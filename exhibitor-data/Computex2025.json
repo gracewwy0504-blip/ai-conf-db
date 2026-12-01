@@ -1,8 +1,8 @@
 {
   "id": "Computex2025",
   "source": "www.computextaipei.com.tw",
-  "count": 492,
-  "updatedAt": "2026-11-01T10:02:11Z",
+  "count": 496,
+  "updatedAt": "2026-12-01T20:24:03Z",
   "exhibitors": [
     {
       "name": "1NCE / SoftBank",
@@ -40,33 +40,6 @@
       "countryZh": "韩国"
     },
     {
-      "name": "3drens",
-      "nameEn": "3drens",
-      "booth": "S1014",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S1014 S1014",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "3M Taiwan Ltd.",
-      "nameEn": "3M Taiwan Ltd.",
-      "booth": "I0004",
-      "stage": "融资未公开",
-      "product": "Computer Power Supply",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "7Hz Inc.",
-      "nameEn": "7Hz Inc.",
-      "booth": "S0529",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0529 S0529",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
       "name": "A Barristor Company",
       "nameEn": "A Barristor Company",
       "booth": "S0304",
@@ -76,60 +49,11 @@
       "countryZh": "韩国"
     },
     {
-      "name": "A-Four Tech Co., Ltd.",
-      "nameEn": "A4 TECH,Bloody,Fstyler",
-      "booth": "Q0906",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端"
-      ],
-      "product": "PC Keyboard",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
       "name": "AAEON Technology Inc.",
-      "nameEn": "AAEON Technology Inc.",
+      "nameEn": "AAEON",
       "booth": "J1310",
       "stage": "融资未公开",
-      "product": "Physical Show Booth No.: TWTC Exhibition Hall 1 Robotics A0618 A0618",
-      "country": "Taiwan",
-      "countryZh": "台湾",
-      "cats": [
-        "机器人 / 具身智能"
-      ]
-    },
-    {
-      "name": "ABA LOCKS INTERNATIONAL CO., LTD.",
-      "nameEn": "ABA",
-      "booth": "Q0333c",
-      "stage": "融资未公开",
-      "product": "Computer Lock",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "ABILITY ENTERPRISE CO., LTD.",
-      "nameEn": "ABILITY ENTERPRISE CO., LTD.",
-      "booth": "A0919a",
-      "stage": "融资未公开",
-      "cats": [
-        "机器人 / 具身智能"
-      ],
-      "product": "Robot,Robotic Arm",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "Academia Sinica",
-      "nameEn": "Academia Sinica",
-      "booth": "S0524",
-      "stage": "融资未公开",
-      "cats": [
-        "芯片 / 算力",
-        "数据 / 云 / 安全"
-      ],
-      "product": "Semiconductors & Core Tech,Edge Computing,Artificial Intelligence & Big Data",
+      "product": "Embedded Products",
       "country": "Taiwan",
       "countryZh": "台湾"
     },
@@ -154,27 +78,6 @@
         "数据 / 云 / 安全"
       ],
       "product": "Automated & Industrial Controller Module",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "ACCU THERM CORP.",
-      "nameEn": "ACCU THERM CORP.",
-      "booth": "P0932",
-      "stage": "融资未公开",
-      "cats": [
-        "工业 / 制造"
-      ],
-      "product": "IIoT Solution",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "Accucrazy",
-      "nameEn": "Accucrazy",
-      "booth": "S0712a",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0712a S0712a",
       "country": "Taiwan",
       "countryZh": "台湾"
     },
@@ -216,15 +119,6 @@
       "countryZh": "中国"
     },
     {
-      "name": "Acer Incorporated",
-      "nameEn": "Acer,Predator",
-      "booth": "L0802",
-      "stage": "融资未公开",
-      "product": "Laptop Computer",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
       "name": "ACES ELECTRONICS CO., LTD",
       "nameEn": "ACES",
       "booth": "I1307",
@@ -246,15 +140,6 @@
         "数据 / 云 / 安全"
       ],
       "product": "Network Antenna",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AcroCyte Therapeutics, Inc.",
-      "nameEn": "AcroCyte Therapeutics, Inc.",
-      "booth": "S0311a",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0311a S0311a",
       "country": "Taiwan",
       "countryZh": "台湾"
     },
@@ -289,42 +174,11 @@
       "countryZh": "日本"
     },
     {
-      "name": "ACTECK TECHNOLOGY CO., LTD",
-      "nameEn": "ACTECK TECHNOLOGY CO., LTD",
-      "booth": "S1417",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S1417 S1417",
-      "country": "Taiwan",
-      "countryZh": "台湾",
-      "cats": []
-    },
-    {
-      "name": "ACTION STAR TECHNOLOGY CO., LTD.",
-      "nameEn": "ACTION STAR TECHNOLOGY CO., LTD.",
-      "booth": "Q1006",
-      "stage": "融资未公开",
-      "product": "Other Computer Peripherals",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
       "name": "Adapter Technology Co., Ltd.",
       "nameEn": "Adapter Tech.",
       "booth": "I0529",
       "stage": "融资未公开",
       "product": "Switching Power Supply,AC / DC Adapter,Computer Power Supply",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "ADATA Technology Co., Ltd.",
-      "nameEn": "ADATA,XPG",
-      "booth": "L0617a",
-      "stage": "融资未公开",
-      "cats": [
-        "数据 / 云 / 安全"
-      ],
-      "product": "Laptop Computer",
       "country": "Taiwan",
       "countryZh": "台湾"
     },
@@ -353,181 +207,11 @@
       "countryZh": "台湾"
     },
     {
-      "name": "ADLINK TECHNOLOGY INC.",
-      "nameEn": "ADLINK",
-      "booth": "P0425a",
-      "stage": "融资未公开",
-      "cats": [
-        "工业 / 制造"
-      ],
-      "product": "Industrial Computer",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "Administration for Digital Industries",
-      "nameEn": "Administration for Digital Industries",
-      "booth": "S0524",
-      "stage": "融资未公开",
-      "cats": [
-        "大模型 / 算法",
-        "数据 / 云 / 安全"
-      ],
-      "product": "Artificial Intelligence & Big Data,Generative AI & LLM",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "ADOMAX TECHNOLOGY CO., LTD.",
-      "nameEn": "ADOMAX TECHNOLOGY CO., LTD.",
-      "booth": "Q0915",
-      "stage": "融资未公开",
-      "product": "Mouse",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "Advanced Acoustic Technology Corporation",
-      "nameEn": "AATC",
-      "booth": "D0834",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端"
-      ],
-      "product": "PC Speaker",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "Advanced Materials Co. |Ltd.",
-      "nameEn": "Advanced Materials Co. |Ltd.",
-      "booth": "S1014",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S1014 S1014",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "Advantech Co., Ltd.",
-      "nameEn": "Advantech Co., Ltd.",
-      "booth": "K0603a",
-      "stage": "融资未公开",
-      "cats": [
-        "工业 / 制造",
-        "机器人 / 具身智能",
-        "芯片 / 算力"
-      ],
-      "product": "Physical Show Booth No.: TWTC Exhibition Hall 1 Robotics A0618 A0618",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "Aeolus Robotics Company",
-      "nameEn": "Aeolus Robotics Company",
-      "booth": "A1116",
-      "stage": "融资未公开",
-      "cats": [
-        "机器人 / 具身智能"
-      ],
-      "product": "Robot",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "Aeromax Technology Co., Ltd.",
-      "nameEn": "AEROMAX",
-      "booth": "K1405",
-      "stage": "融资未公开",
-      "product": "Wireless Audio Receiver, Adapter & Transmitter,Power Bank",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AFOX",
-      "nameEn": "AFOX",
-      "booth": "Q0710a",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端"
-      ],
-      "product": "PC Cooling & Fan,Graphics Card",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AGI TECHNOLOGY CO., LTD.",
-      "nameEn": "AGi",
-      "booth": "L1117a",
-      "stage": "融资未公开",
-      "product": "Solid State Drive (SSD),DRAM",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
       "name": "Ahoku Electronic Company",
       "nameEn": "AHOKU",
       "booth": "I0018",
       "stage": "融资未公开",
       "product": "Plug,Socket,Switching Power Supply,AC / DC Adapter,Power Converter",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AI TIMES INC",
-      "nameEn": "AI TIMES INC",
-      "booth": "A0325a",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端"
-      ],
-      "product": "Head & Bluetooth Earphone",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AIC Inc.",
-      "nameEn": "AIC",
-      "booth": "N1106",
-      "stage": "融资未公开",
-      "cats": [
-        "芯片 / 算力",
-        "工业 / 制造"
-      ],
-      "product": "Server,Industrial Motherboard",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AIDATA CORP.LTD.",
-      "nameEn": "aidata",
-      "booth": "Q1323",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端",
-        "数据 / 云 / 安全"
-      ],
-      "product": "Laptop Bag,Handheld Bag & Case,Handheld Holder,Other Mobile Phone & Tablet PC Accessories,TV Mount,Other Computer Peripherals",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AIFA TECHNOLOGY CORP.",
-      "nameEn": "AIFA TECH",
-      "booth": "J1233",
-      "stage": "融资未公开",
-      "cats": [
-        "数据 / 云 / 安全"
-      ],
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 1 (TaiNEX 1) Advanced Communication & Networking J1233 J1233",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AII Max Technology",
-      "nameEn": "AII Max Technology",
-      "booth": "M1111a",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 1 (TaiNEX 1) System Integration Solution M1111a M1111a",
       "country": "Taiwan",
       "countryZh": "台湾"
     },
@@ -544,15 +228,6 @@
       "countryZh": "中国"
     },
     {
-      "name": "AILEEN AGRITECH BIO CO. | LTD.",
-      "nameEn": "AILEEN AGRITECH BIO CO. | LTD.",
-      "booth": "S0923",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0923 S0923",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
       "name": "AIO Europe BV",
       "nameEn": "AIO",
       "booth": "N0325a",
@@ -565,37 +240,6 @@
       "countryZh": "荷兰"
     },
     {
-      "name": "Aiplux Technology Co., Ltd.",
-      "nameEn": "Aiplux Technology Co., Ltd.",
-      "booth": "S0311a",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0311a S0311a",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AiQ Smart Clothing Inc.",
-      "nameEn": "AiQ",
-      "booth": "N1213a",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 1 (TaiNEX 1) System Integration Solution N1213a N1213a",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AirLive Technology Corporation",
-      "nameEn": "AirLive",
-      "booth": "K0932",
-      "stage": "融资未公开",
-      "cats": [
-        "AI 基础设施",
-        "数据 / 云 / 安全"
-      ],
-      "product": "Router,Gateway,Wireless AP / Bridge,Network Switch,IP Camera,Cloud Computing & IT Services",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
       "name": "Airoha Technology Corp.",
       "nameEn": "Airoha Technology Corp.",
       "booth": "D0229",
@@ -604,15 +248,6 @@
         "芯片 / 算力"
       ],
       "product": "System on Chip(SOC)",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AItewan BioMedical Technology Inc.",
-      "nameEn": "AItewan BioMedical Technology Inc.",
-      "booth": "S0923",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0923 S0923",
       "country": "Taiwan",
       "countryZh": "台湾"
     },
@@ -649,19 +284,6 @@
       "countryZh": "加拿大"
     },
     {
-      "name": "ALFA NETWORK INC",
-      "nameEn": "ALFA",
-      "booth": "A0507a",
-      "stage": "融资未公开",
-      "cats": [
-        "工业 / 制造",
-        "数据 / 云 / 安全"
-      ],
-      "product": "Industrial Automatic & Smart Machinery Turnkey Equipment,IIoT Solution",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
       "name": "ALGO ARTIS CORPORATION",
       "nameEn": "ALGO ARTIS CORPORATION",
       "booth": "S0118",
@@ -669,33 +291,6 @@
       "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0118 S0118",
       "country": "Japan",
       "countryZh": "日本"
-    },
-    {
-      "name": "All Best Electronics Co., Ltd.",
-      "nameEn": "All Best Electronics Co., Ltd.",
-      "booth": "I0024",
-      "stage": "融资未公开",
-      "product": "Electrical Connectors,Other Computer Components & Parts,Optical Fiber",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "Alpenglow Tek",
-      "nameEn": "Alpenglow Tek",
-      "booth": "S0209a",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0209a S0209a",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "Alpha Intelligence Manifolds",
-      "nameEn": "Alpha Intelligence Manifolds",
-      "booth": "S0712a",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0712a S0712a",
-      "country": "Taiwan",
-      "countryZh": "台湾"
     },
     {
       "name": "Alphacool International GmbH",
@@ -764,45 +359,6 @@
       "countryZh": "台湾"
     },
     {
-      "name": "AMAZING CHIP SEMICONDUCTOR CORPORATION",
-      "nameEn": "AMAZING CHIP SEMICONDUCTOR CORPORATION",
-      "booth": "R0931",
-      "stage": "融资未公开",
-      "cats": [
-        "芯片 / 算力"
-      ],
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) AI Computing & System Integration Solution R0931 R0931",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "Ambedded Technology Co., Ltd",
-      "nameEn": "Ambedded Technology",
-      "booth": "R0834",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) AI Computing & System Integration Solution R0834 R0834",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "Amelio Biomedical Co., Ltd.",
-      "nameEn": "Amelio Biomedical Co., Ltd.",
-      "booth": "S0311a",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0311a S0311a",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AMICCOM Electronics Corporation",
-      "nameEn": "AMICCOM",
-      "booth": "D0129",
-      "stage": "融资未公开",
-      "product": "IC Design, Packaging & Foundry",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
       "name": "Amphenol",
       "nameEn": "Amphenol",
       "booth": "J0632",
@@ -842,24 +398,6 @@
       "countryZh": "台湾"
     },
     {
-      "name": "Andes Technology Corporation",
-      "nameEn": "AndesCore™",
-      "booth": "M1111a",
-      "stage": "融资未公开",
-      "product": "IC Design, Packaging & Foundry",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AngkeInfo",
-      "nameEn": "AngkeInfo",
-      "booth": "S1014",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S1014 S1014",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
       "name": "Aniah",
       "nameEn": "Aniah",
       "booth": "S0724",
@@ -867,15 +405,6 @@
       "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0724 S0724",
       "country": "France",
       "countryZh": "法国"
-    },
-    {
-      "name": "Anivance ai",
-      "nameEn": "Anivance ai",
-      "booth": "S0712a",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0712a S0712a",
-      "country": "Taiwan",
-      "countryZh": "台湾"
     },
     {
       "name": "ANJI JIFANG FURNITURE CO.,LTD",
@@ -887,36 +416,6 @@
       "countryZh": "中国"
     },
     {
-      "name": "AnMo Electronics Corporation",
-      "nameEn": "AnMo, Dino-Lite",
-      "booth": "Q0624a",
-      "stage": "融资未公开",
-      "product": "Other Computer Peripherals",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "Antec Inc.",
-      "nameEn": "Antec Inc.",
-      "booth": "Q0217a",
-      "stage": "融资未公开",
-      "product": "Computer Case",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AnXpert Advanced Co., Ltd.",
-      "nameEn": "Ansys",
-      "booth": "J1329",
-      "stage": "融资未公开",
-      "cats": [
-        "工业 / 制造"
-      ],
-      "product": "Industrial Software",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
       "name": "AON3D",
       "nameEn": "AON3D",
       "booth": "S0506",
@@ -924,15 +423,6 @@
       "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0506 S0506",
       "country": "Canada",
       "countryZh": "加拿大"
-    },
-    {
-      "name": "Apacer Technology Inc.",
-      "nameEn": "Apacer,宇瞻",
-      "booth": "I0108",
-      "stage": "融资未公开",
-      "product": "DRAM",
-      "country": "Taiwan",
-      "countryZh": "台湾"
     },
     {
       "name": "APALTEK CO.,LTD.",
@@ -980,24 +470,6 @@
       "countryZh": "台湾"
     },
     {
-      "name": "APEX Precision Technology Corp.",
-      "nameEn": "Metal Circular Connector Series,Waterproof Connector Series,Mil-spec Connector Series",
-      "booth": "A0235a",
-      "stage": "融资未公开",
-      "product": "Electrical Connectors",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "APLEX Technology Inc.",
-      "nameEn": "APLEX,ADOTEC",
-      "booth": "Q0502",
-      "stage": "融资未公开",
-      "product": "Human Machine Interface (HMI)",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
       "name": "APLUS POWER CORP.",
       "nameEn": "APLUS",
       "booth": "Q1316a",
@@ -1041,15 +513,6 @@
         "工业 / 制造"
       ],
       "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) AI Computing & System Integration Solution R0731 R0731 AI Platform AI Service Cloud ESG SI SmartManufacturing AI Platform AI Service Cloud ESG SI SmartManufacturing",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AQUIVIO Co. |Ltd",
-      "nameEn": "AQUIVIO Co. |Ltd",
-      "booth": "S0923",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0923 S0923",
       "country": "Taiwan",
       "countryZh": "台湾"
     },
@@ -1104,44 +567,11 @@
       "countryZh": "台湾"
     },
     {
-      "name": "AREA T886 LTD.",
-      "nameEn": "AREA T886 LTD.",
-      "booth": "S0923",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0923 S0923",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "Areca Technology Corporation",
-      "nameEn": "ARECA",
-      "booth": "Q0331a",
-      "stage": "融资未公开",
-      "cats": [
-        "AI 基础设施"
-      ],
-      "product": "Communication Cable,Embedded Products,Other Computer Peripherals,Surveillance Accessories,Cloud Computing & IT Services",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
       "name": "Arestech Solution Inc.",
       "nameEn": "Arestech,兆雲智能",
       "booth": "P0321a",
       "stage": "融资未公开",
       "product": "Embedded Products",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "ARIESYS TECHNOLOGY Co., LTD.",
-      "nameEn": "ARIESYS TECHNOLOGY Co., LTD.",
-      "booth": "P1301a",
-      "stage": "融资未公开",
-      "cats": [
-        "工业 / 制造"
-      ],
-      "product": "Industrial Computer",
       "country": "Taiwan",
       "countryZh": "台湾"
     },
@@ -1156,18 +586,6 @@
       "product": "PC Motherboard,Computer Case,Computer Power Supply,Solid State Drive (SSD),Graphics Card,DRAM",
       "country": "Hong Kong",
       "countryZh": "香港"
-    },
-    {
-      "name": "ARMCo Lab",
-      "nameEn": "ARMCo Lab",
-      "booth": "S0304",
-      "stage": "融资未公开",
-      "cats": [
-        "数据 / 云 / 安全"
-      ],
-      "product": "Big Data & Analytics / AI",
-      "country": "Taiwan",
-      "countryZh": "台湾"
     },
     {
       "name": "Ashinne Technology Co., Ltd.",
@@ -1194,37 +612,6 @@
       "countryZh": "台湾"
     },
     {
-      "name": "ASON INNOVATION",
-      "nameEn": "ASON INNOVATION",
-      "booth": "S1014",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S1014 S1014",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "ASPEED Technology Inc.",
-      "nameEn": "ASPEED,Cupola360",
-      "booth": "M0403a",
-      "stage": "融资未公开",
-      "product": "IC Design, Packaging & Foundry,IP Camera",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "ASRock Inc.",
-      "nameEn": "ASRock,ASRockRack,ASRock Industrial,ASJade Tech",
-      "booth": "R0514",
-      "stage": "融资未公开",
-      "cats": [
-        "芯片 / 算力",
-        "工业 / 制造"
-      ],
-      "product": "Server",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
       "name": "ASSIGN Inc.",
       "nameEn": "ASSIGN Inc.",
       "booth": "S0118",
@@ -1238,44 +625,11 @@
       "countryZh": "日本"
     },
     {
-      "name": "ASUS TECHNOLOGY INC.",
-      "nameEn": "ASUS",
-      "booth": "M0820",
-      "stage": "融资未公开",
-      "product": "Laptop Computer",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "ASUSTeK Computer Inc.",
-      "nameEn": "ASUSTeK Computer Inc.",
-      "booth": "M0504",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: TWTC Exhibition Hall 1 Robotics A0618 A0618",
-      "country": "Taiwan",
-      "countryZh": "台湾",
-      "cats": [
-        "机器人 / 具身智能"
-      ]
-    },
-    {
       "name": "ASUSTOR Inc.",
       "nameEn": "ASUSTOR",
       "booth": "R0702",
       "stage": "融资未公开",
       "product": "Others",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "ATEN INTERNATIONAL CO., LTD.",
-      "nameEn": "ATEN",
-      "booth": "K0116",
-      "stage": "融资未公开",
-      "cats": [
-        "数据 / 云 / 安全"
-      ],
-      "product": "Other Networking",
       "country": "Taiwan",
       "countryZh": "台湾"
     },
@@ -1306,27 +660,6 @@
       "countryZh": "美国"
     },
     {
-      "name": "ATP Electronics, Inc.",
-      "nameEn": "ATP Electronics, Inc.",
-      "booth": "R0914",
-      "stage": "融资未公开",
-      "product": "Embedded Products,Solid State Drive (SSD)",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "ATW TECHNOLOGY INC.",
-      "nameEn": "ATW,LOOPCOMM",
-      "booth": "K1131",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端"
-      ],
-      "product": "Router,Gateway",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
       "name": "AUO Display Plus Corporation",
       "nameEn": "AUO Display Plus Corporation",
       "booth": "D0407a",
@@ -1339,50 +672,11 @@
       "countryZh": "台湾"
     },
     {
-      "name": "AURAS Technology Co., Ltd.",
-      "nameEn": "AURAS",
-      "booth": "J0806",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 1 (TaiNEX 1) AI Computing & Tech J0806 J0806",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AVC Industrial Corp.",
-      "nameEn": "AVC,全冠",
-      "booth": "A0219",
-      "stage": "融资未公开",
-      "cats": [
-        "工业 / 制造"
-      ],
-      "product": "Other Computer Components & Parts",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AVEMA TECHNOLOGY CO., LTD.",
-      "nameEn": "AVEMA TECHNOLOGY CO., LTD.",
-      "booth": "N1023",
-      "stage": "融资未公开",
-      "product": "GPS,Other Automobile Electronics,Car Tracker",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
       "name": "AVerMedia Technologies, Inc.",
       "nameEn": "AVerMedia,圓剛",
       "booth": "J0802",
       "stage": "融资未公开",
       "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 1 (TaiNEX 1) AI Computing & Tech J0802 J0802",
-      "country": "Taiwan",
-      "countryZh": "台湾"
-    },
-    {
-      "name": "AWAREK",
-      "nameEn": "AWAREK",
-      "booth": "S1014",
-      "stage": "融资未公开",
-      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S1014 S1014",
       "country": "Taiwan",
       "countryZh": "台湾"
     },
@@ -1427,6 +721,20 @@
       "product": "PC Motherboard,Solid State Drive (SSD),Graphics Card,DRAM",
       "country": "Hong Kong",
       "countryZh": "香港"
+    },
+    {
+      "name": "BEC Technologies",
+      "nameEn": "BEC Technologies",
+      "booth": "N0814",
+      "stage": "融资未公开",
+      "cats": [
+        "AI 基础设施",
+        "机器人 / 具身智能",
+        "数据 / 云 / 安全"
+      ],
+      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 1 (TaiNEX 1) Smart Mobility and Drone Tech N0814 N0814 6G AI Platform CyberSecurity SmartCity WiFi6E WiFi7 6G AI Platform CyberSecurity SmartCity WiFi6E WiFi7",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "Bederly Company Limited",
@@ -1475,6 +783,44 @@
       "countryZh": "中国"
     },
     {
+      "name": "Bellwether Electronic Corp.",
+      "nameEn": "Bellwether",
+      "booth": "M1119a",
+      "stage": "融资未公开",
+      "cats": [
+        "芯片 / 算力"
+      ],
+      "product": "AI Server",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "Bellwin Information Co Ltd",
+      "nameEn": "Bellwin",
+      "booth": "K0024",
+      "stage": "融资未公开",
+      "cats": [
+        "数据 / 云 / 安全"
+      ],
+      "product": "Other Networking",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "BIOSTAR MICROTECH INT'L CORP.",
+      "nameEn": "BIOSTAR",
+      "booth": "P0914",
+      "stage": "融资未公开",
+      "cats": [
+        "AI 基础设施",
+        "消费电子 / 终端",
+        "工业 / 制造"
+      ],
+      "product": "Industrial Computer,Embedded Products,Industrial Motherboard,PC Motherboard,Graphics Card,DRAM",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
       "name": "BIWIN STORAGE TECHNOLOGY CO., LTD.",
       "nameEn": "BIWIN STORAGE TECHNOLOGY CO., LTD.",
       "booth": "R0102",
@@ -1486,6 +832,18 @@
       "product": "Solid State Drive (SSD),USB Flash Drive,Memory Card",
       "country": "Mainland China",
       "countryZh": "中国"
+    },
+    {
+      "name": "BizLink International Corp.",
+      "nameEn": "BizLink",
+      "booth": "N0802",
+      "stage": "融资未公开",
+      "cats": [
+        "机器人 / 具身智能"
+      ],
+      "product": "Robot,Electric Vehicle Battery & Charger,ADAS (Advanced Driver Assistance System),Smart Cockpit",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "BOMARE COMPANY SARL",
@@ -1508,6 +866,15 @@
       "product": "Server,All-In-One & Desktop Computer,Laptop Computer,Industrial Computer",
       "country": "Mainland China",
       "countryZh": "中国"
+    },
+    {
+      "name": "Brinno Incorporated",
+      "nameEn": "Brinno",
+      "booth": "FPGA",
+      "stage": "融资未公开",
+      "product": "Image Recognition Service / Device",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "Busan-Jinhae Free Economic Zone",
@@ -1553,6 +920,24 @@
       "countryZh": "阿联酋"
     },
     {
+      "name": "C.D. Great Industry Co., LTD",
+      "nameEn": "C.D. Great Industry Co., LTD",
+      "booth": "Q0910",
+      "stage": "融资未公开",
+      "product": "Handheld Holder,TV Mount,Other Computer Peripherals",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "C.Y. Intelligence Co., Ltd.",
+      "nameEn": "C.Y. Intelligence Co., Ltd.",
+      "booth": "R0832",
+      "stage": "融资未公开",
+      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) AI Computing & System Integration Solution R0832 R0832",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
       "name": "Caesarea Labs",
       "nameEn": "Caesarea Labs",
       "booth": "S0724",
@@ -1569,6 +954,28 @@
       "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 1 (TaiNEX 1) System Integration Solution N1314 N1314 Liquidcooling Liquidcooling",
       "country": "United Kingdom",
       "countryZh": "英国"
+    },
+    {
+      "name": "CAYIN Technology Co., Ltd.",
+      "nameEn": "CAYIN",
+      "booth": "P1202b",
+      "stage": "融资未公开",
+      "cats": [
+        "芯片 / 算力",
+        "消费电子 / 终端"
+      ],
+      "product": "E-paper Display,Server,Business Intelligence Service",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "CE LINK LIMITED",
+      "nameEn": "CE LINK LIMITED",
+      "booth": "Q0909",
+      "stage": "融资未公开",
+      "product": "Handheld Cable,USB Adapter, Cable & Hub",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "CEJN Products Far East Pte Ltd – Taiwan Branch",
@@ -1598,6 +1005,77 @@
       "countryZh": "捷克"
     },
     {
+      "name": "Cervoz Technology Co., Ltd.",
+      "nameEn": "Cervoz",
+      "booth": "P0820",
+      "stage": "融资未公开",
+      "cats": [
+        "机器人 / 具身智能"
+      ],
+      "product": "Embedded Products,Solid State Drive (SSD),Memory Card,Other Add-On & Interface Cards,DRAM",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "ChangXin Innovations Technology CO.,Ltd.",
+      "nameEn": "ChangXin Innovations Technology CO.,Ltd.",
+      "booth": "S0604",
+      "stage": "融资未公开",
+      "product": "Kiosk,Bar Code Scanner,Printer,Barcode Printer,POS Accessories ,POS Printer",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "Channel Well Technology Co., Ltd.",
+      "nameEn": "CWT",
+      "booth": "LLM",
+      "stage": "融资未公开",
+      "cats": [
+        "大模型 / 算法",
+        "消费电子 / 终端"
+      ],
+      "product": "AC / DC Adapter,Computer Power Supply",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "Chenbro Micom Co., LTD.",
+      "nameEn": "Chenbro",
+      "booth": "J0317a",
+      "stage": "融资未公开",
+      "cats": [
+        "芯片 / 算力",
+        "AI 基础设施",
+        "消费电子 / 终端",
+        "数据 / 云 / 安全"
+      ],
+      "product": "Server,Mini PC Barebone",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "CHIEFTEC - Matronix Int Co., Ltd.",
+      "nameEn": "CHIEFTEC",
+      "booth": "I0013",
+      "stage": "融资未公开",
+      "product": "Computer Power Supply",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "Chih Kang Material Company Ltd.",
+      "nameEn": "Chih Kang Material Company Ltd.",
+      "booth": "P1413",
+      "stage": "融资未公开",
+      "cats": [
+        "芯片 / 算力",
+        "工业 / 制造"
+      ],
+      "product": "Uninterruptible Power Supply (UPS),Server,Industrial Computer",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
       "name": "Chipsea Technologies (Shenzhen) Corp.",
       "nameEn": "chipsea",
       "booth": "P0825",
@@ -1610,6 +1088,18 @@
       "countryZh": "中国"
     },
     {
+      "name": "CHIPSET COMMUNICATION CO., LTD.",
+      "nameEn": "CHIPSET COMMUNICATION CO., LTD.",
+      "booth": "P1433",
+      "stage": "融资未公开",
+      "cats": [
+        "芯片 / 算力"
+      ],
+      "product": "Other Computer Peripherals,KVM Cable & Switch,USB Adapter, Cable & Hub",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
       "name": "Chongqing BOE Smart Electronic Systems Co., Ltd.",
       "nameEn": "Chongqing BOE Smart Electronic Systems Co., Ltd.",
       "booth": "D0229a",
@@ -1620,6 +1110,51 @@
       "product": "E-paper Display",
       "country": "Mainland China",
       "countryZh": "中国"
+    },
+    {
+      "name": "CHT Security Co., Ltd.",
+      "nameEn": "SecuTex,CypherCom,HorusEyes",
+      "booth": "R0632",
+      "stage": "融资未公开",
+      "cats": [
+        "数据 / 云 / 安全"
+      ],
+      "product": "Antivirus & Security Software",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "Cincon Electronics Co., Ltd.",
+      "nameEn": "Cincon Electronics Co., Ltd.",
+      "booth": "Q0716",
+      "stage": "融资未公开",
+      "product": "AC / DC Adapter,Power Converter",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "Cincoze Co., Ltd.",
+      "nameEn": "Cincoze",
+      "booth": "Q0401a",
+      "stage": "融资未公开",
+      "cats": [
+        "工业 / 制造"
+      ],
+      "product": "Industrial Computer,Embedded Products",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "CipherLab Co., Ltd.",
+      "nameEn": "CipherLab,欣技資訊",
+      "booth": "P0307a",
+      "stage": "融资未公开",
+      "cats": [
+        "数据 / 云 / 安全"
+      ],
+      "product": "Data Capturing & Identification",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "Circulus, Inc.",
@@ -1663,6 +1198,15 @@
       "countryZh": "马来西亚"
     },
     {
+      "name": "Coil Technology Corporation",
+      "nameEn": "Coil Technology Corporation",
+      "booth": "D0732",
+      "stage": "融资未公开",
+      "product": "Switching Power Supply,Power Converter",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
       "name": "Colder Products Company",
       "nameEn": "CPC",
       "booth": "J1302",
@@ -1689,10 +1233,56 @@
       "countryZh": "英国"
     },
     {
+      "name": "Compal electronics, inc.",
+      "nameEn": "Compal",
+      "booth": "M0804",
+      "stage": "融资未公开",
+      "cats": [
+        "芯片 / 算力"
+      ],
+      "product": "Server,Laptop Computer,Connectivity Devices,Auto Electronics,Smart Medical Solutions",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "Compertum Microsystems lnc",
+      "nameEn": "Compertum Microsystems lnc",
+      "booth": "AI",
+      "stage": "融资未公开",
+      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0926 S0926 AI AI",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
       "name": "COMPUTEX TAIPEI",
       "nameEn": "COMPUTEX TAIPEI",
       "stage": "融资未公开",
       "product": "0"
+    },
+    {
+      "name": "Compuware Technology Inc.",
+      "nameEn": "CPW,supermicro,COMPUWARE",
+      "booth": "HPC",
+      "stage": "融资未公开",
+      "cats": [
+        "AI 基础设施",
+        "消费电子 / 终端"
+      ],
+      "product": "Physical Show Booth No.: TWTC Exhibition Hall 1 TechXperience D0617a D0617a AI Cloud Edge GreenEnergy GreenTech HPC AI Cloud Edge GreenEnergy GreenTech HPC",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "Connection Technology Systems Inc.",
+      "nameEn": "CTS",
+      "booth": "K1305",
+      "stage": "融资未公开",
+      "cats": [
+        "数据 / 云 / 安全"
+      ],
+      "product": "Network Switch",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "ConnectX Co Ltd",
@@ -1730,6 +1320,18 @@
       "countryZh": "德国"
     },
     {
+      "name": "Copartner Tech Corp.",
+      "nameEn": "Copartner Tech Corp.",
+      "booth": "K1301",
+      "stage": "融资未公开",
+      "cats": [
+        "工业 / 制造"
+      ],
+      "product": "Automated & Industrial Controller Module,Communication Cable,Embedded Products,Computer Cables & Connectors,USB Adapter, Cable & Hub",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
       "name": "CORETECH Co. |LTD",
       "nameEn": "CORETECH Co. |LTD",
       "booth": "S1013",
@@ -1748,11 +1350,71 @@
       "countryZh": "韩国"
     },
     {
+      "name": "CreAlien Co., Ltd.",
+      "nameEn": "CreAlien, Vaporcool",
+      "booth": "S0304",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端",
+        "数据 / 云 / 安全"
+      ],
+      "product": "AI Air Cooling / Liquid Cooling System,DI Water 2 Phase Cooling System,Liquid Cooling System",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "CREATING CLOUD TECHNOLOGY CO., LTD",
+      "nameEn": "WinNexus,WinVans",
+      "booth": "A1208",
+      "stage": "融资未公开",
+      "cats": [
+        "芯片 / 算力",
+        "AI 基础设施",
+        "数据 / 云 / 安全"
+      ],
+      "product": "Server",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
       "name": "Crosscosmos Co,.Ltd.",
       "nameEn": "Crosscosmos Co,.Ltd.",
       "stage": "融资未公开",
       "country": "Japan",
       "countryZh": "日本"
+    },
+    {
+      "name": "CSA Group Taiwan",
+      "nameEn": "CSA Group Taiwan",
+      "booth": "N0526",
+      "stage": "融资未公开",
+      "product": "AI Air Cooling / Liquid Cooling System",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "CTC Union Technologies Co., Ltd.",
+      "nameEn": "CTC Union",
+      "booth": "K1207",
+      "stage": "融资未公开",
+      "cats": [
+        "数据 / 云 / 安全"
+      ],
+      "product": "Network Switch",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "CTK CONTACT ELECTRONICS CO., LTD",
+      "nameEn": "CTK",
+      "booth": "K1227",
+      "stage": "融资未公开",
+      "cats": [
+        "数据 / 云 / 安全"
+      ],
+      "product": "Plug,Electrical Connectors,Computer Cables & Connectors,Other Networking,Other Automobile Electronics,Surveillance Accessories",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "CzechInvest: Investment and Business Development Agency",
@@ -1771,6 +1433,18 @@
       "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0203a S0203a",
       "country": "Korea, South Korea",
       "countryZh": "韩国"
+    },
+    {
+      "name": "DAHUI TECH LIMITED LIABILITY COMPANY",
+      "nameEn": "Double-G",
+      "booth": "P0802c",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端"
+      ],
+      "product": "LCD Display Module,LCD Monitor,LED Display & Monitor",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "Damo (Shanghai) Technology Co., Ltd.",
@@ -1815,6 +1489,18 @@
       "countryZh": "新加坡"
     },
     {
+      "name": "Darveen Co., Ltd.",
+      "nameEn": "Darveen",
+      "booth": "P0814",
+      "stage": "融资未公开",
+      "cats": [
+        "工业 / 制造"
+      ],
+      "product": "Industrial Computer",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
       "name": "Dassault Systèmes",
       "nameEn": "Dassault Systemes",
       "booth": "AI",
@@ -1826,6 +1512,15 @@
       "product": "AI & Big Data,Generative AI",
       "country": "France",
       "countryZh": "法国"
+    },
+    {
+      "name": "Datotek International",
+      "nameEn": "Datotek,Dato,ARES",
+      "booth": "I1124",
+      "stage": "融资未公开",
+      "product": "DRAM",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "DEEMMI PET CO., LTD.",
@@ -1897,6 +1592,27 @@
       "product": "Application Software,AI Server,Open Source Hardware & Software",
       "country": "United States",
       "countryZh": "美国"
+    },
+    {
+      "name": "Delta Electronics, Inc.",
+      "nameEn": "Delta,Innergie,Vivitek",
+      "booth": "L0601a",
+      "stage": "融资未公开",
+      "product": "Others",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "Dexmart Technology Corporation",
+      "nameEn": "Dexmart Technology Corporation",
+      "booth": "UAV",
+      "stage": "融资未公开",
+      "cats": [
+        "机器人 / 具身智能"
+      ],
+      "product": "Motor Controller,Motor Drive / Inverter",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "Diden Robotics",
@@ -2100,18 +1816,6 @@
       "countryZh": "中国"
     },
     {
-      "name": "Dongguan Qinghai Electronics Technology Co., Ltd.",
-      "nameEn": "Dongguan Qinghai Electronics Technology Co., Ltd.",
-      "booth": "L0020",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端"
-      ],
-      "product": "PC Cooling & Fan,Other Add-On & Interface Cards,Gaming Accessories",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
       "name": "Dongguan Qiyou Photoelectric co.,ltd",
       "nameEn": "Qiyou",
       "booth": "K1229a",
@@ -2120,28 +1824,6 @@
         "数据 / 云 / 安全"
       ],
       "product": "Other Computer Components & Parts,Network Adapter / Network Interface Card (NIC),Wireless WAN Dongle/Module",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
-      "name": "Dongguan Ruiheng Electronic Technology Co., Ltd.",
-      "nameEn": "MHD 瑞亨",
-      "booth": "I0028",
-      "stage": "融资未公开",
-      "product": "AC / DC Adapter,Computer Power Supply,Fast Charging Technology",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
-      "name": "Dongguan Sibositong Industrial Co., Ltd.",
-      "nameEn": "JONSBO, JONSPLUS",
-      "booth": "Q0223a",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端",
-        "工业 / 制造"
-      ],
-      "product": "Heat Sink & Pipe,Computer Case,PC Cooling & Fan,Other Computer Components & Parts,Liquid Cooling System",
       "country": "Mainland China",
       "countryZh": "中国"
     },
@@ -2194,25 +1876,16 @@
       "countryZh": "中国"
     },
     {
-      "name": "Dongguan World Pass Industrial Co., Ltd.",
-      "nameEn": "Dongguan World Pass Industrial Co., Ltd.",
-      "booth": "Q0134a",
+      "name": "Double Max International Co., Ltd.",
+      "nameEn": "Double Max International Co., Ltd.",
+      "booth": "N1224",
       "stage": "融资未公开",
       "cats": [
-        "工业 / 制造"
+        "消费电子 / 终端"
       ],
-      "product": "USB Adapter, Cable & Hub,Bluetooth Adapter & Receiver",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
-      "name": "Dongguan Xunling New Technology Co., LTD",
-      "nameEn": "Dongguan Xunling New Technology Co., LTD",
-      "booth": "J0234",
-      "stage": "融资未公开",
-      "product": "AI Air Cooling / Liquid Cooling System",
-      "country": "Mainland China",
-      "countryZh": "中国"
+      "product": "Computer Cables & Connectors,USB Adapter, Cable & Hub,IP Phone",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "Dracula Technologies",
@@ -2238,6 +1911,36 @@
       "countryZh": "捷克"
     },
     {
+      "name": "E Ink Holdings Inc.",
+      "nameEn": "E Ink Holdings Inc.",
+      "booth": "D0101",
+      "stage": "融资未公开",
+      "product": "E-book Reader",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "E-Century Technical & Industrial Corporation",
+      "nameEn": "E-Century",
+      "booth": "Q0809",
+      "stage": "融资未公开",
+      "cats": [
+        "工业 / 制造"
+      ],
+      "product": "Other Computer Peripherals",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "E-CONN. ELECTRONIC CO., LTD.",
+      "nameEn": "E-CONN. ELECTRONIC CO., LTD.",
+      "booth": "K1329",
+      "stage": "融资未公开",
+      "product": "Sensors,Computer Power Supply,Other Computer Components & Parts,Computer Cables & Connectors",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
       "name": "Eagle Wireless",
       "nameEn": "Eagle Wireless",
       "booth": "P0930",
@@ -2258,6 +1961,50 @@
       "countryZh": "日本"
     },
     {
+      "name": "Eastern Global Corporation",
+      "nameEn": "Eastern Global",
+      "booth": "Q0229a",
+      "stage": "融资未公开",
+      "product": "TV Mount",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "Ecolab Limited",
+      "nameEn": "Ecolab,Nalco Water",
+      "booth": "R0125",
+      "stage": "融资未公开",
+      "cats": [
+        "数据 / 云 / 安全"
+      ],
+      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) AI Computing & System Integration Solution R0125 R0125 AI CircularEconomy DataCenter GreenTech Liquidcooling AI CircularEconomy DataCenter GreenTech Liquidcooling",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "EDAC POWER ELECTRONICS CO., LTD.",
+      "nameEn": "EDAC,EDAC POWER",
+      "booth": "I0325a",
+      "stage": "融资未公开",
+      "product": "Switching Power Supply",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "Edgecore Networks Corporation",
+      "nameEn": "Edgecore Networks",
+      "booth": "HPC",
+      "stage": "融资未公开",
+      "cats": [
+        "芯片 / 算力",
+        "消费电子 / 终端",
+        "数据 / 云 / 安全"
+      ],
+      "product": "Server",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
       "name": "EdgeCortix",
       "nameEn": "EdgeCortix",
       "booth": "S0409a",
@@ -2265,6 +2012,24 @@
       "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0409a S0409a",
       "country": "Japan",
       "countryZh": "日本"
+    },
+    {
+      "name": "EEChain Optronics Corp",
+      "nameEn": "EEChain Optronics Corp",
+      "booth": "Q1333a",
+      "stage": "融资未公开",
+      "product": "Touch Screen Monitor & Panel",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "EET/EDN",
+      "nameEn": "EET/EDN",
+      "booth": "A0113",
+      "stage": "融资未公开",
+      "product": "Physical Show Booth No.: TWTC Exhibition Hall 1 Media A0113 A0113",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "Eleventh Fleet Pte. Ltd.",
@@ -2288,15 +2053,6 @@
       "countryZh": "印度"
     },
     {
-      "name": "ELSA Optronics Technology(ShenZhen) Co., Ltd",
-      "nameEn": "ELSA",
-      "booth": "N0413a",
-      "stage": "融资未公开",
-      "product": "LCD Monitor",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
       "name": "EM Microelectronic",
       "nameEn": "EM Microelectronic",
       "booth": "N0025",
@@ -2311,16 +2067,16 @@
       "countryZh": "瑞士"
     },
     {
-      "name": "Emdoor Digital Technology Co., Ltd.",
-      "nameEn": "EMDOOR",
-      "booth": "M0419a",
+      "name": "Emerson",
+      "nameEn": "Emerson",
+      "booth": "M1233a",
       "stage": "融资未公开",
       "cats": [
-        "消费电子 / 终端"
+        "数据 / 云 / 安全"
       ],
-      "product": "Tablet PC,Laptop Computer",
-      "country": "Mainland China",
-      "countryZh": "中国"
+      "product": "Data Capturing & Identification / Supervisory Control & Data Acquisition (SCADA)",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "EMMONS INDUSTRIAL LIMITED",
@@ -2354,6 +2110,15 @@
       "product": "Live Streaming Solutions,Business & Office Software,Natural Language Processing Service/ Device,Deep Learning Service / Device,IP Phone,Videophone,Biometircs System,IT & Internet Services",
       "country": "Canada",
       "countryZh": "加拿大"
+    },
+    {
+      "name": "EngineStar Technology Inc.",
+      "nameEn": "EngineStar Technology Inc.",
+      "booth": "R1231",
+      "stage": "融资未公开",
+      "product": "Solid State Drive (SSD)",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "Enplas Corporation",
@@ -2398,6 +2163,19 @@
       "countryZh": "瑞典"
     },
     {
+      "name": "Eraytroniks Company Limited",
+      "nameEn": "Eraytroniks Company Limited",
+      "booth": "S0925",
+      "stage": "融资未公开",
+      "cats": [
+        "芯片 / 算力",
+        "消费电子 / 终端"
+      ],
+      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0925 S0925 AI Edge EdgeAI Embedded HPC Semiconductor AI Edge EdgeAI Embedded HPC Semiconductor",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
       "name": "ESA BIC Czech Republic",
       "nameEn": "ESA BIC Czech Republic",
       "booth": "S0224",
@@ -2419,13 +2197,13 @@
       "countryZh": "香港"
     },
     {
-      "name": "EVE Energy Co., Ltd.",
-      "nameEn": "EVE Energy",
-      "booth": "D0517a",
+      "name": "Etron Technology, Inc.",
+      "nameEn": "Etron,eYs3D,DeCloak",
+      "booth": "L0401a",
       "stage": "融资未公开",
-      "product": "Lithium & Li-ion Battery",
-      "country": "Mainland China",
-      "countryZh": "中国"
+      "product": "IC Design, Packaging & Foundry",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "Everidge Co., Ltd.",
@@ -2476,16 +2254,30 @@
       "countryZh": "意大利"
     },
     {
-      "name": "EXPRESS LUCK INDUSTRIAL (ZHONGSHAN) LIMITED",
-      "nameEn": "expressluck",
-      "booth": "L0529a",
+      "name": "EZBOND CHEMICAL CO., LTD.",
+      "nameEn": "DOWSIL,ZYMET",
+      "booth": "R0331a",
+      "stage": "融资未公开",
+      "cats": [
+        "芯片 / 算力",
+        "消费电子 / 终端",
+        "数据 / 云 / 安全"
+      ],
+      "product": "Thermal Adhesive & Grease",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "FabiaTech Corporation",
+      "nameEn": "FabiaTech",
+      "booth": "P1407",
       "stage": "融资未公开",
       "cats": [
         "工业 / 制造"
       ],
-      "product": "All-In-One & Desktop Computer",
-      "country": "Mainland China",
-      "countryZh": "中国"
+      "product": "Embedded Products,Industrial Motherboard",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "Farmio Pte. Ltd",
@@ -2495,15 +2287,6 @@
       "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S1320 S1320",
       "country": "Singapore",
       "countryZh": "新加坡"
-    },
-    {
-      "name": "Farreach Electronics Co.Limited",
-      "nameEn": "SKW, Farreach",
-      "booth": "P0129",
-      "stage": "融资未公开",
-      "product": "KVM Cable & Switch,USB Adapter, Cable & Hub",
-      "country": "Mainland China",
-      "countryZh": "中国"
     },
     {
       "name": "Faytech Tech.Co.,Ltd.",
@@ -2527,17 +2310,17 @@
       "countryZh": "中国"
     },
     {
-      "name": "FIREFLY TECHNOLOGY CO.,LTD",
-      "nameEn": "FIREFLY TECHNOLOGY CO.,LTD",
-      "booth": "P1417",
+      "name": "Ficer Technology Co., Ltd.",
+      "nameEn": "Ficer,Ficer TradeMark Certificate ( Taiwan ),Ficer US TradeMark Certificate",
+      "booth": "K0532",
       "stage": "融资未公开",
       "cats": [
-        "芯片 / 算力",
-        "工业 / 制造"
+        "工业 / 制造",
+        "数据 / 云 / 安全"
       ],
-      "product": "Industrial Computer,AI Server",
-      "country": "Mainland China",
-      "countryZh": "中国"
+      "product": "Optical Fiber",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "FIRST PLAYER TECHNOLOGY (GUANGZHOU) CO., LTD.",
@@ -2577,6 +2360,31 @@
       "countryZh": "中国"
     },
     {
+      "name": "Forcecon Tech. Co., Ltd.",
+      "nameEn": "Forcecon Tech. Co., Ltd.",
+      "booth": "EV",
+      "stage": "融资未公开",
+      "cats": [
+        "AI 基础设施",
+        "数据 / 云 / 安全"
+      ],
+      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 1 (TaiNEX 1) System Integration Solution N1006 N1006 6G AI AutonomousVehicles Cloud DataCenter EV 6G AI AutonomousVehicles Cloud DataCenter EV",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "Formosa Chemicals & Fibre Corporation",
+      "nameEn": "TAIRILOY PC/ABS,TAIRILAC ABS,TAIRIPRO",
+      "booth": "D0527",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端"
+      ],
+      "product": "Computer Case",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
       "name": "Forte Weise Global Commerce Co., Limited",
       "nameEn": "Forte Weise Global Commerce Co., Limited",
       "booth": "S1318",
@@ -2607,6 +2415,30 @@
       "countryZh": "丹麦"
     },
     {
+      "name": "Friendtrol Technologies, Inc.",
+      "nameEn": "Friendtrol Technologies, Inc.",
+      "booth": "L0012",
+      "stage": "融资未公开",
+      "cats": [
+        "工业 / 制造"
+      ],
+      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 1 (TaiNEX 1) System Integration Solution L0012 L0012 AI Service IIoT AI Service IIoT",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "Frontier Technology Inc.",
+      "nameEn": "TrendSonic,ACE POWER",
+      "booth": "J1306",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端"
+      ],
+      "product": "Switching Power Supply,Computer Case,Computer Power Supply,PC Cooling & Fan",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
       "name": "Frore Systems Inc.",
       "nameEn": "AirJet, AirJet PAK",
       "booth": "P1401a",
@@ -2616,13 +2448,16 @@
       "countryZh": "美国"
     },
     {
-      "name": "Fujian Touch-China Technology Co.,ltd.",
-      "nameEn": "Fujian Touch-China Technology Co.,ltd.",
-      "booth": "P1320a",
+      "name": "FS-TECH COMPANY LTD.",
+      "nameEn": "FS-TECH COMPANY LTD.",
+      "booth": "R0824",
       "stage": "融资未公开",
-      "product": "LCD Monitor,Touch Screen Monitor & Panel",
-      "country": "Mainland China",
-      "countryZh": "中国"
+      "cats": [
+        "AI 基础设施"
+      ],
+      "product": "Image Recognition Service / Device",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "Fusion Worldwide",
@@ -2634,16 +2469,34 @@
       "countryZh": "新加坡"
     },
     {
-      "name": "Gainscha Auto ID Co., Ltd.",
-      "nameEn": "Gainscha",
-      "booth": "P0901a",
+      "name": "G.Skill International Enterprise Co., Ltd.",
+      "nameEn": "G.SKILL",
+      "booth": "I0818",
+      "stage": "融资未公开",
+      "product": "DRAM",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "Garage+",
+      "nameEn": "Garage+",
+      "booth": "S0304",
+      "stage": "融资未公开",
+      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0304 S0304",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "Gates Industrial Singapore PTE LTD. Taiwan Branch",
+      "nameEn": "Gates Industrial Singapore PTE LTD. Taiwan Branch",
+      "booth": "A233b",
       "stage": "融资未公开",
       "cats": [
         "工业 / 制造"
       ],
-      "product": "Desktop Barcode Printer,Industrial Barcode Printer,RFID Printer,Thermal Mobile Printer,Thermal Receipt Printer",
-      "country": "Mainland China",
-      "countryZh": "中国"
+      "product": "Physical Show Booth No.: TWTC Exhibition Hall 1 TechXperience A233b A233b",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "Gauss Algorithmic",
@@ -2667,19 +2520,6 @@
       "countryZh": "美国"
     },
     {
-      "name": "Geniatech",
-      "nameEn": "Geniatech",
-      "booth": "D0427a",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端",
-        "工业 / 制造"
-      ],
-      "product": "Industrial Automatic & Smart Machinery Turnkey Equipment,E-paper Display,Embedded Products,Smart Grids",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
       "name": "GEOMETRIC FUTURE",
       "nameEn": "Geometrice Future",
       "booth": "Q1115",
@@ -2693,18 +2533,52 @@
       "countryZh": "中国"
     },
     {
-      "name": "GLOBAL CHIP INDUSTRIAL CO., LIMITED",
-      "nameEn": "Mellanox, SEAGATE, INTEL",
-      "booth": "R0301",
+      "name": "Gi Far Technology Co., Ltd.",
+      "nameEn": "Gi Far Technology Co., Ltd.",
+      "booth": "A0911a",
       "stage": "融资未公开",
       "cats": [
-        "芯片 / 算力",
-        "工业 / 制造",
-        "数据 / 云 / 安全"
+        "消费电子 / 终端"
       ],
-      "product": "Embedded Processor,Industrial Motherboard,Hard Disk Drive (HDD),Solid State Drive (SSD),Graphics Card,Network Adapter / Network Interface Card (NIC),CPU/GPU/APU,Wi-Fi / ZigBee Dongle & Module",
-      "country": "Mainland China",
-      "countryZh": "中国"
+      "product": "LCD Display Module",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "GIGA-TMS INC.",
+      "nameEn": "PROMAG,SCANNEL",
+      "booth": "P0104",
+      "stage": "融资未公开",
+      "product": "Card Reader",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "GIGABYTE TECHNOLOGY CO., LTD.",
+      "nameEn": "GIGABYTE",
+      "booth": "K0802",
+      "stage": "融资未公开",
+      "cats": [
+        "AI 基础设施",
+        "数据 / 云 / 安全",
+        "消费电子 / 终端",
+        "芯片 / 算力"
+      ],
+      "product": "Laptop Computer,PC Motherboard,Graphics Card",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
+      "name": "GlacialTech Inc.",
+      "nameEn": "GlacialTech,GlacialPower",
+      "booth": "Q1233a",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端"
+      ],
+      "product": "PC Cooling & Fan",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "GMORS Japan Corporation",
@@ -2714,6 +2588,15 @@
       "product": "Other Computer Components & Parts,Liquid Cooling System",
       "country": "Japan",
       "countryZh": "日本"
+    },
+    {
+      "name": "GOLDKEY TECHNOLOGY CORPORATION",
+      "nameEn": "Neo Forza",
+      "booth": "P0514",
+      "stage": "融资未公开",
+      "product": "Solid State Drive (SSD),USB Flash Drive,Memory Card,DRAM",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "Government of Ontario",
@@ -2737,6 +2620,18 @@
       "countryZh": "韩国"
     },
     {
+      "name": "Graid Technology, Inc.",
+      "nameEn": "Graid Technology, Inc.",
+      "booth": "HPC",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端"
+      ],
+      "product": "Disk Array / RAID",
+      "country": "Taiwan",
+      "countryZh": "台湾"
+    },
+    {
       "name": "Greneta Corp.",
       "nameEn": "Greneta Corp.",
       "booth": "S0712a",
@@ -2746,25 +2641,13 @@
       "countryZh": "韩国"
     },
     {
-      "name": "Guangdong Chuntex Elite Electronic Technology Co., LTD",
-      "nameEn": "Guangdong Chuntex Elite Electronic Technology Co., LTD",
-      "booth": "Q0124",
+      "name": "GTA Material Co., Ltd.",
+      "nameEn": "GTA",
+      "booth": "D0627",
       "stage": "融资未公开",
-      "product": "LCD Monitor,Touch Screen Monitor & Panel,Graphics Tablet,Other Computer Peripherals,Computer Rack",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
-      "name": "Guangdong Oshid Precision Intelligent Manufacturing Technology Co., Ltd.",
-      "nameEn": "OSHID",
-      "booth": "L1306",
-      "stage": "融资未公开",
-      "cats": [
-        "工业 / 制造"
-      ],
-      "product": "Keycap",
-      "country": "Mainland China",
-      "countryZh": "中国"
+      "product": "Thermal Adhesive & Grease",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "GUANGDONG SOHOO TECHNOLOGY CO.,LTD",
@@ -2815,36 +2698,6 @@
       "countryZh": "中国"
     },
     {
-      "name": "Guangzhou HAVIT Technology Co., Ltd.",
-      "nameEn": "Guangzhou HAVIT Technology Co., Ltd.",
-      "booth": "L1229a",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端"
-      ],
-      "product": "Projector,Head & Bluetooth Earphone,Bluetooth & Wi-Fi Wireless Speaker,Power Bank,Handheld Charger,Gaming Headphone & Headset & Microphone,Gaming Keyboard,Gaming Mouse",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
-      "name": "Guangzhou Heshi Office Equipment Co., Ltd.",
-      "nameEn": "Guangzhou Heshi Office Equipment Co., Ltd.",
-      "booth": "P1307",
-      "stage": "融资未公开",
-      "product": "Mobile POS",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
-      "name": "Guangzhou Jnp Enterprise Management Consulting Co.,Ltd.",
-      "nameEn": "Guangzhou Jnp Enterprise Management Consulting Co.,Ltd.",
-      "booth": "N0003",
-      "stage": "融资未公开",
-      "product": "Computer Case,Other Computer Components & Parts",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
       "name": "Guangzhou Juchuang Electronic Technology Co., Ltd",
       "nameEn": "Guangzhou Juchuang Electronic Technology Co., Ltd",
       "booth": "S0904",
@@ -2857,46 +2710,22 @@
       "countryZh": "中国"
     },
     {
-      "name": "Guangzhou Ruixaming Electronics Technology Co., Ltd.",
-      "nameEn": "Guangzhou Ruixaming Electronics Technology Co., Ltd.",
-      "booth": "Q0834c",
+      "name": "Gujitech SYSTEM TECHNOLOGY CO., LTD.",
+      "nameEn": "古吉",
+      "booth": "P0204",
       "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端"
-      ],
-      "product": "Computer Case,PC Cooling & Fan",
-      "country": "Mainland China",
-      "countryZh": "中国"
+      "product": "POS System,Kiosk,Business Intelligence Service",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
-      "name": "GUANGZHOU SYBLE CO.,LTD",
-      "nameEn": "SYBLE",
-      "booth": "P0107",
+      "name": "GUS Technology Co.,Ltd",
+      "nameEn": "GUS Technology Co.,Ltd",
+      "booth": "A0310",
       "stage": "融资未公开",
-      "cats": [
-        "工业 / 制造"
-      ],
-      "product": "IOT Sensor Device,Mobile POS",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
-      "name": "Guangzhou Xianyou Intelligent Technology Co., Ltd",
-      "nameEn": "Guangzhou Xianyou Intelligent Technology Co., Ltd",
-      "booth": "L0001",
-      "stage": "融资未公开",
-      "product": "Laptop Computer,LCD Monitor",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
-      "name": "GUANGZHOU ZONERICH BUSINESS MACHINE CO., LTD.",
-      "nameEn": "Zonerich",
-      "booth": "P0703",
-      "stage": "融资未公开",
-      "product": "POS System,Kiosk,Card Reader",
-      "country": "Mainland China",
-      "countryZh": "中国"
+      "product": "Lithium & Li-ion Battery",
+      "country": "Taiwan",
+      "countryZh": "台湾"
     },
     {
       "name": "Gwangyang Bay Area Free Economic Zone",
@@ -2915,19 +2744,6 @@
       "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0203a S0203a",
       "country": "Korea, South Korea",
       "countryZh": "韩国"
-    },
-    {
-      "name": "HANGZHOU ZKONG NETWORKS CO., LTD",
-      "nameEn": "HANGZHOU ZKONG NETWORKS CO., LTD",
-      "booth": "D0421",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端",
-        "数据 / 云 / 安全"
-      ],
-      "product": "E-paper Display",
-      "country": "Mainland China",
-      "countryZh": "中国"
     },
     {
       "name": "Hanmi Micronics",
@@ -2962,15 +2778,6 @@
       "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0304 S0304",
       "country": "United States",
       "countryZh": "美国"
-    },
-    {
-      "name": "Hanshow Technology Co., LTD.",
-      "nameEn": "Hanshow Technology Co., LTD.",
-      "booth": "D0417a",
-      "stage": "融资未公开",
-      "product": "Others",
-      "country": "Mainland China",
-      "countryZh": "中国"
     },
     {
       "name": "HDMI Licensing Administrator, Inc.",
@@ -3050,18 +2857,6 @@
       "countryZh": "泰国"
     },
     {
-      "name": "HKC CORPORATION LIMITED",
-      "nameEn": "HKC Corporation Limited",
-      "booth": "D0317a",
-      "stage": "融资未公开",
-      "product": "Computer Case,Computer Power Supply,LCD Monitor",
-      "country": "Mainland China",
-      "countryZh": "中国",
-      "cats": [
-        "消费电子 / 终端"
-      ]
-    },
-    {
       "name": "HOFFMAN SCHROFF PTE LTD",
       "nameEn": "nVent",
       "booth": "N0122",
@@ -3086,18 +2881,6 @@
       "countryZh": "中国"
     },
     {
-      "name": "HONGKONG CHASE-ONE INFORMATION CO., LIMITED",
-      "nameEn": "HONGKONG CHASE-ONE INFORMATION CO., LIMITED",
-      "booth": "L0011",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端"
-      ],
-      "product": "Mini PC Barebone,All-In-One & Desktop Computer,PC Motherboard",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
       "name": "Hosin Global Electronics Co.,Ltd",
       "nameEn": "宏芯宇,HosinGlobal",
       "booth": "R1320a",
@@ -3107,94 +2890,11 @@
       "countryZh": "中国"
     },
     {
-      "name": "Huilian cloud technology (Shenzhen) Co., Ltd",
-      "nameEn": "HVLANYN",
-      "booth": "N0027",
-      "stage": "融资未公开",
-      "cats": [
-        "AI 基础设施",
-        "消费电子 / 终端"
-      ],
-      "product": "Mini PC Barebone,All-In-One & Desktop Computer,Laptop Computer",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
-      "name": "Huizhou Jiadalong Electronic Technology Co. , Ltd",
-      "nameEn": "GATERON",
-      "booth": "L1301",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端"
-      ],
-      "product": "PC Keyboard,Mouse",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
       "name": "Huizhou Jiuzi Electronic Technology Co.,Ltd",
       "nameEn": "Jiuzi Electronic",
       "booth": "P0325a",
       "stage": "融资未公开",
       "product": "Esports,Gaming Accessories,Gaming Keyboard",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
-      "name": "Huizhou Shunxinjie Electronic Technology Co., Ltd.",
-      "nameEn": "SUNXI",
-      "booth": "L1101a",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端"
-      ],
-      "product": "Switching Power Supply,Computer Case,PC Cooling & Fan",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
-      "name": "Huizhou SmartByte Technology Co.,Ltd",
-      "nameEn": "Huizhou SmartByte Technology Co.,Ltd",
-      "booth": "K0009",
-      "stage": "融资未公开",
-      "cats": [
-        "数据 / 云 / 安全"
-      ],
-      "product": "Fiber Media Converter,Network Switch",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
-      "name": "Huizhou Trantek Electronics Co., Ltd.",
-      "nameEn": "TTC",
-      "booth": "Q1034c",
-      "stage": "融资未公开",
-      "product": "Game Controller & Joystick,Gaming Keyboard,Gaming Mouse",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
-      "name": "Hunan Dlsum Technology Co., Ltd",
-      "nameEn": "DLSUM",
-      "booth": "P1101c",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端",
-        "工业 / 制造"
-      ],
-      "product": "All-In-One & Desktop Computer,Industrial Computer,POS System,Point of Sales PC,POS Accessories",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
-      "name": "HUNAN FULLRIVER INFORMATION TECHNOLOGY CO.，LTD",
-      "nameEn": "HUNAN FULLRIVER INFORMATION TECHNOLOGY CO.，LTD",
-      "booth": "K1227a",
-      "stage": "融资未公开",
-      "cats": [
-        "数据 / 云 / 安全"
-      ],
-      "product": "Router,Network Switch,5G/5G-A/6G Related Products",
       "country": "Mainland China",
       "countryZh": "中国"
     },
@@ -3310,15 +3010,6 @@
       "countryZh": "澳大利亚"
     },
     {
-      "name": "IQUNIX",
-      "nameEn": "IQUNIX",
-      "booth": "M1107a",
-      "stage": "融资未公开",
-      "product": "Computer Case,Gaming Keyboard,Gaming Mouse",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
       "name": "IrisGo",
       "nameEn": "IrisGo",
       "booth": "S0114",
@@ -3381,24 +3072,6 @@
       "countryZh": "日本"
     },
     {
-      "name": "Jiangmen Hengji Crafts Technology Co., Ltd",
-      "nameEn": "Jiangmen Hengji Crafts Technology Co., Ltd",
-      "booth": "P1330a",
-      "stage": "融资未公开",
-      "product": "Other Computer Peripherals,Mouse Pad & Wrist Rest",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
-      "name": "Jiangsu Bravo View Electronic Technology Co.,LTD",
-      "nameEn": "Jiangsu Bravo View Electronic Technology Co.,LTD",
-      "booth": "P0626",
-      "stage": "融资未公开",
-      "product": "All-In-One & Desktop Computer,Computer Terminal,LCD Monitor",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
       "name": "Jiangsu Enmane Electronics Industry Co., Ltd",
       "nameEn": "ENMANE",
       "booth": "K0930",
@@ -3407,18 +3080,6 @@
         "数据 / 云 / 安全"
       ],
       "product": "Other Networking,Communication Board,Optical Fiber,Communication Cable",
-      "country": "Mainland China",
-      "countryZh": "中国"
-    },
-    {
-      "name": "Jiangxi Xingtai Technology Inc.",
-      "nameEn": "Jiangxi Xingtai Technology Inc.",
-      "booth": "D0411a",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端"
-      ],
-      "product": "E-paper Display",
       "country": "Mainland China",
       "countryZh": "中国"
     },
@@ -3486,18 +3147,6 @@
       "product": "Smart Wearable Device,Head & Bluetooth Earphone,Bluetooth & Wi-Fi Wireless Speaker",
       "country": "Hong Kong",
       "countryZh": "香港"
-    },
-    {
-      "name": "Kinpower International Ltd",
-      "nameEn": "Kinpower International Ltd",
-      "booth": "I0301",
-      "stage": "融资未公开",
-      "cats": [
-        "消费电子 / 终端"
-      ],
-      "product": "Computer Case,PC Cooling & Fan,Other Computer Peripherals",
-      "country": "Mainland China",
-      "countryZh": "中国"
     },
     {
       "name": "Kompenzo",
@@ -3616,6 +3265,19 @@
       "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0409a S0409a Embedded EnergyStorage GreenEnergy GreenTech SmartHome Wearables Embedded EnergyStorage GreenEnergy GreenTech SmartHome Wearables",
       "country": "Sweden",
       "countryZh": "瑞典"
+    },
+    {
+      "name": "Linkreal Co., Ltd.",
+      "nameEn": "LR-LINK",
+      "booth": "K0021",
+      "stage": "融资未公开",
+      "cats": [
+        "AI 基础设施",
+        "数据 / 云 / 安全"
+      ],
+      "product": "Disk Array / RAID,Networking Storage,Network Adapter / Network Interface Card (NIC),Other Networking,Optical Fiber,5G/5G-A/6G Related Products,Wi-Fi / ZigBee Dongle & Module",
+      "country": "Mainland China",
+      "countryZh": "中国"
     },
     {
       "name": "Linque",
@@ -3999,6 +3661,19 @@
       "countryZh": "以色列"
     },
     {
+      "name": "Ningbo HYCONNECT Communication Technology Co., Ltd.",
+      "nameEn": "HYCONNECT",
+      "booth": "K0931a",
+      "stage": "融资未公开",
+      "cats": [
+        "工业 / 制造",
+        "数据 / 云 / 安全"
+      ],
+      "product": "Network Adapter / Network Interface Card (NIC),LPWAN Module (LTE / NBIoT / LoRa / Sigfox / Weightless),Other Networking,Communication Antenna,Optical Fiber,IT & Internet Services,Wireless WAN Dongle/Module",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
       "name": "Nirik inc",
       "nameEn": "Nirik inc",
       "booth": "S0003",
@@ -4201,6 +3876,18 @@
       "product": "Smart Wearable Device",
       "country": "Singapore",
       "countryZh": "新加坡"
+    },
+    {
+      "name": "Pocketbook International SA",
+      "nameEn": "InkPoster,Ionnyk",
+      "booth": "D0331a",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端"
+      ],
+      "product": "E-paper Display,E-book Reader",
+      "country": "Mainland China",
+      "countryZh": "中国"
     },
     {
       "name": "Point Mobile Co., Ltd.",
@@ -4500,6 +4187,18 @@
       "countryZh": "韩国"
     },
     {
+      "name": "SHANGHAI VENSIN COMPUTER TECHNOLOGY CO., LTD",
+      "nameEn": "SHANGHAI VENSIN COMPUTER TECHNOLOGY CO., LTD",
+      "booth": "P1319",
+      "stage": "融资未公开",
+      "cats": [
+        "工业 / 制造"
+      ],
+      "product": "Industrial Computer,Embedded Products,Human Machine Interface (HMI)",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
       "name": "Share-Me",
       "nameEn": "Share-Me",
       "booth": "S0118",
@@ -4507,6 +4206,323 @@
       "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0118 S0118",
       "country": "Japan",
       "countryZh": "日本"
+    },
+    {
+      "name": "Shenyang Jesen Pos Co., Ltd.",
+      "nameEn": "Jesen",
+      "booth": "P0808",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端"
+      ],
+      "product": "POS System,Point of Sales PC",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen C&D Electronics Co. | Ltd. Jiaxing Branch",
+      "nameEn": "Shenzhen C&D Electronics Co. | Ltd. Jiaxing Branch",
+      "booth": "S0009",
+      "stage": "融资未公开",
+      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0009 S0009 SmartHome SmartHome",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen CSIP Science & Technology Co., Ltd",
+      "nameEn": "Shenzhen CSIP Science & Technology Co., Ltd",
+      "booth": "N0622",
+      "stage": "融资未公开",
+      "product": "Lithium & Li-ion Battery,Gaming Mouse,Motorcycle Battery",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen Cudy Technology Co,. Ltd.",
+      "nameEn": "Cudy",
+      "booth": "K1101a",
+      "stage": "融资未公开",
+      "cats": [
+        "数据 / 云 / 安全"
+      ],
+      "product": "Modems,Router,Network Hub,Fiber Media Converter,Network Switch,Network Adapter / Network Interface Card (NIC),Other Networking,5G/5G-A/6G Related Products",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen Depend Electronics Limited",
+      "nameEn": "Depend",
+      "booth": "R1309",
+      "stage": "融资未公开",
+      "product": "Microcontroller(MCU),Hard Disk Drive (HDD),Solid State Drive (SSD),Graphics Card,DRAM",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen DYscan Technology Co., Ltd",
+      "nameEn": "Shenzhen DYscan Technology Co., Ltd",
+      "booth": "P0502c",
+      "stage": "融资未公开",
+      "product": "Bar Code Scanner,Barcode Printer,POS Accessories",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "SHENZHEN ELECTRON TECHNOLOGY CO.,LTD",
+      "nameEn": "SHENZHEN ELECTRON TECHNOLOGY CO.,LTD",
+      "booth": "P1026",
+      "stage": "融资未公开",
+      "product": "Kiosk",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen Fluence Technology PLC.",
+      "nameEn": "Shenzhen Fluence Technology PLC.",
+      "booth": "N0520",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端"
+      ],
+      "product": "Computer Case,PC Cooling & Fan,Other Computer Peripherals",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen Gooxi Digital Intelligence Technology Co., Ltd.",
+      "nameEn": "Gooxi",
+      "booth": "AI",
+      "stage": "融资未公开",
+      "cats": [
+        "芯片 / 算力",
+        "消费电子 / 终端"
+      ],
+      "product": "Server,PC Motherboard,AI Server",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen Hi-Net Technology Co.,Ltd",
+      "nameEn": "Shenzhen Hi-Net Technology Co.,Ltd",
+      "booth": "K0431",
+      "stage": "融资未公开",
+      "cats": [
+        "数据 / 云 / 安全"
+      ],
+      "product": "Network Switch",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen Huikeyuan Co., Ltd",
+      "nameEn": "Shenzhen Huikeyuan Co., Ltd",
+      "booth": "I0902",
+      "stage": "融资未公开",
+      "product": "Switching Power Supply,AC / DC Adapter",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "ShenZhen KingDian Technology Co.,Limited",
+      "nameEn": "ShenZhen KingDian Technology Co.,Limited",
+      "booth": "R1326",
+      "stage": "融资未公开",
+      "cats": [
+        "芯片 / 算力"
+      ],
+      "product": "Solid State Drive (SSD),DRAM",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen KINGONE Information Technology Co., LTD",
+      "nameEn": "Shenzhen KINGONE Information Technology Co., LTD",
+      "booth": "S1212",
+      "stage": "融资未公开",
+      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S1212 S1212",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen KTC Commercial Display Technology Co., Ltd.",
+      "nameEn": "Shenzhen KTC Commercial Display Technology Co., Ltd.",
+      "booth": "M1308",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端"
+      ],
+      "product": "Projector,LCD Monitor,Gaming Monitor",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "SHENZHEN KYSONA INTELLIGENT EQUIPMENT CO., LTD",
+      "nameEn": "Kysona",
+      "booth": "P1229",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端"
+      ],
+      "product": "Gaming Accessories,Gaming Headphone & Headset & Microphone,Gaming Keyboard,Gaming Mouse",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen Lingdechuang Technology Co., Ltd.",
+      "nameEn": "Fanxiang, Fikwot, Ediloca",
+      "booth": "R1332",
+      "stage": "融资未公开",
+      "cats": [
+        "AI 基础设施",
+        "数据 / 云 / 安全"
+      ],
+      "product": "Hard Disk Drive (HDD),Solid State Drive (SSD),Networking Storage",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "shenzhen macwell electronics co.,ltd",
+      "nameEn": "shenzhen macwell electronics co.,ltd",
+      "booth": "S0806",
+      "stage": "融资未公开",
+      "cats": [
+        "芯片 / 算力"
+      ],
+      "product": "AI,Edge AI",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "SHENZHEN MADIGI ELECTRONIC TECHNOLOGY CO.,LTD",
+      "nameEn": "MADIGI",
+      "booth": "N1102",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端"
+      ],
+      "product": "Tablet PC,Mini PC Barebone,Laptop Computer",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen Maxtang Computer Co., Ltd",
+      "nameEn": "Maxtang",
+      "booth": "P1029",
+      "stage": "融资未公开",
+      "cats": [
+        "AI 基础设施",
+        "工业 / 制造"
+      ],
+      "product": "Industrial Computer,Industrial Motherboard,POS System,Kiosk,IIoT Platform,IIoT Solution,Digital Signage,Single Board Computer (SBC)",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen Meetion Tech Co., Limited",
+      "nameEn": "Meetion",
+      "booth": "Q0117",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端"
+      ],
+      "product": "Game Controller & Joystick,Gaming Headphone & Headset & Microphone,Gaming Keyboard",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "SHENZHEN MINEW TECHNOLOGIES CO., LTD.",
+      "nameEn": "SHENZHEN MINEW TECHNOLOGIES CO., LTD.",
+      "booth": "D0133",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端"
+      ],
+      "product": "E-paper Display",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen Oreton Technology Co., Ltd",
+      "nameEn": "Oreton",
+      "booth": "R0305",
+      "stage": "融资未公开",
+      "cats": [
+        "AI 基础设施",
+        "消费电子 / 终端"
+      ],
+      "product": "PC Motherboard,Solid State Drive (SSD),Disk Enclosure,USB Flash Drive,DRAM",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "ShenZhen Realbom Intellitech CO.,LTD",
+      "nameEn": "ShenZhen Realbom Intellitech CO.,LTD",
+      "booth": "P0630",
+      "stage": "融资未公开",
+      "cats": [
+        "工业 / 制造"
+      ],
+      "product": "Industrial Computer,Embedded Products,Industrial Motherboard",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen Rrj-Display Technology Co.,Ltd",
+      "nameEn": "Shenzhen Rrj-Display Technology Co.,Ltd",
+      "booth": "S0113",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端",
+        "工业 / 制造"
+      ],
+      "product": "Industrial Computer",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "Shenzhen Thinkview Tech Co., Ltd",
+      "nameEn": "Thinkview",
+      "booth": "M0529",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端"
+      ],
+      "product": "Tablet PC,Mini PC Barebone,All-In-One & Desktop Computer,Laptop Computer",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "SHENZHEN XASTRA TECHNOLOGY CO.,LTD",
+      "nameEn": "SHENZHEN XASTRA TECHNOLOGY CO.,LTD",
+      "booth": "Q1105",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端"
+      ],
+      "product": "Computer Case,Computer Power Supply,PC Cooling & Fan",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "SHENZHEN XIN SAIKE TECHNOLOGY CO., LTD.",
+      "nameEn": "SHENZHEN XIN SAIKE TECHNOLOGY CO., LTD.",
+      "booth": "P1403",
+      "stage": "融资未公开",
+      "cats": [
+        "工业 / 制造"
+      ],
+      "product": "Automated & Industrial Controller Module,Embedded Processor,Industrial Motherboard",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "SHENZHENSHI JIUMENG ELECTRONICS TECHNOLOGY CO.,LTD",
+      "nameEn": "JIUMENG",
+      "booth": "I1329a",
+      "stage": "融资未公开",
+      "product": "Switching Power Supply,Computer Power Supply,AI Switching Power Supply",
+      "country": "Mainland China",
+      "countryZh": "中国"
     },
     {
       "name": "SHINSEGAE Information & Communication Inc.",
@@ -4717,6 +4733,18 @@
       "countryZh": "香港"
     },
     {
+      "name": "Sunyon Industry Co.,Ltd Dong Guan China",
+      "nameEn": "Sunyon Industry Co.,Ltd Dong Guan China",
+      "booth": "N1325a",
+      "stage": "融资未公开",
+      "cats": [
+        "消费电子 / 终端"
+      ],
+      "product": "Thermal Adhesive & Grease,PC Cooling & Fan",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
       "name": "Superb AI Inc.",
       "nameEn": "Superb AI Inc.",
       "booth": "S0712a",
@@ -4739,6 +4767,15 @@
       "product": "AI Air Cooling / Liquid Cooling System,AI Server,Data Center (DC) / Cloud Service Provider (CSP),Edge Computing,Generative AI / LLM,System Integration",
       "country": "United States",
       "countryZh": "美国"
+    },
+    {
+      "name": "Suzhou BEEHE Technology Co., Ltd",
+      "nameEn": "BEEHE",
+      "booth": "I0012",
+      "stage": "融资未公开",
+      "product": "AI Air Cooling / Liquid Cooling System",
+      "country": "Mainland China",
+      "countryZh": "中国"
     },
     {
       "name": "Synaptics",
@@ -4895,6 +4932,18 @@
       "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S1013 S1013",
       "country": "Japan",
       "countryZh": "日本"
+    },
+    {
+      "name": "Topdisk Enterprise Co., Ltd",
+      "nameEn": "Topdisk Enterprise Co., Ltd",
+      "booth": "R1331",
+      "stage": "融资未公开",
+      "cats": [
+        "AI 基础设施"
+      ],
+      "product": "Solid State Drive (SSD),Disk Enclosure,USB Flash Drive,Memory Card,Other Drives, Storage & Blank Media,OTG Adapter / Hub / Flash Drive",
+      "country": "Mainland China",
+      "countryZh": "中国"
     },
     {
       "name": "TopoLogic Inc.",
@@ -5148,6 +5197,32 @@
       "countryZh": "加拿大"
     },
     {
+      "name": "Weibu Information Inc.",
+      "nameEn": "Weibu",
+      "booth": "N0725a",
+      "stage": "融资未公开",
+      "cats": [
+        "芯片 / 算力",
+        "消费电子 / 终端",
+        "工业 / 制造"
+      ],
+      "product": "Tablet PC,All-In-One & Desktop Computer,Laptop Computer,Industrial Computer,Other Special Computer Systems,PC Motherboard,AI Server",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "WELKIN INDUSTRIAL GROUP LIMITED",
+      "nameEn": "WELKIN INDUSTRIAL GROUP LIMITED",
+      "booth": "S1308",
+      "stage": "融资未公开",
+      "cats": [
+        "工业 / 制造"
+      ],
+      "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S1308 S1308",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
       "name": "Wireless Logic",
       "nameEn": "Wireless Logic",
       "booth": "LEO",
@@ -5168,6 +5243,24 @@
       "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S1024 S1024",
       "country": "Hong Kong",
       "countryZh": "香港"
+    },
+    {
+      "name": "XIAMEN AIYIN TECHNOLOGY CO., LTD.",
+      "nameEn": "XIAMEN AIYIN TECHNOLOGY CO., LTD.",
+      "booth": "P0902c",
+      "stage": "融资未公开",
+      "product": "Bar Code & QR Code System,POS Printer",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
+      "name": "XIAMEN MAKEN TECH CO., LTD",
+      "nameEn": "XIAMEN MAKEN TECH CO., LTD",
+      "booth": "P0709",
+      "stage": "融资未公开",
+      "product": "Kiosk",
+      "country": "Mainland China",
+      "countryZh": "中国"
     },
     {
       "name": "xMEMS Labs, Inc.",
@@ -5216,6 +5309,15 @@
       "countryZh": "西班牙"
     },
     {
+      "name": "YUFENG BATTERY",
+      "nameEn": "Henli Max,NSN,SUYU Max",
+      "booth": "D0431a",
+      "stage": "融资未公开",
+      "product": "Lithium & Li-ion Battery",
+      "country": "Mainland China",
+      "countryZh": "中国"
+    },
+    {
       "name": "Zalman",
       "nameEn": "zalman",
       "booth": "N1024",
@@ -5244,6 +5346,15 @@
       "product": "Physical Show Booth No.: Taipei Nangang Exhibition Center, Hall 2 (TaiNEX 2) InnoVEX S0304 S0304",
       "country": "Korea, South Korea",
       "countryZh": "韩国"
+    },
+    {
+      "name": "Zhaolong Interconnect Technology Co.,Ltd",
+      "nameEn": "Zhaolong Interconnect Technology Co.,Ltd",
+      "booth": "K1409",
+      "stage": "融资未公开",
+      "product": "Optical Fiber,Communication Cable",
+      "country": "Mainland China",
+      "countryZh": "中国"
     },
     {
       "name": "Zoho Corporation Pte. Ltd.",

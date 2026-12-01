@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-01T10:02:11Z",
+  "generatedAt": "2026-12-01T20:24:03Z",
   "companies": [
     {
       "name": ".lumen",
@@ -183,15 +183,6 @@
       ]
     },
     {
-      "name": "3drens",
-      "nameEn": "3drens",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "3H CO., LTD.",
       "nameEn": "3Hk",
       "nameZh": "",
@@ -207,15 +198,6 @@
       "url": "https://www.mmm.com",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "3M Taiwan Ltd.",
-      "nameEn": "3M Taiwan Ltd.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -336,15 +318,6 @@
       ]
     },
     {
-      "name": "7Hz Inc.",
-      "nameEn": "7Hz Inc.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "7X",
       "nameEn": "7X",
       "nameZh": "",
@@ -365,15 +338,6 @@
     {
       "name": "A Barristor Company",
       "nameEn": "A Barristor Company",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "A-Four Tech Co., Ltd.",
-      "nameEn": "A4 TECH,Bloody,Fstyler",
       "nameZh": "",
       "url": "",
       "confIds": [
@@ -419,7 +383,7 @@
     },
     {
       "name": "AAEON Technology Inc.",
-      "nameEn": "AAEON Technology Inc.",
+      "nameEn": "AAEON",
       "nameZh": "",
       "url": "",
       "confIds": [
@@ -478,15 +442,6 @@
       "url": "https://www.abark.tech/",
       "confIds": [
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "ABA LOCKS INTERNATIONAL CO., LTD.",
-      "nameEn": "ABA",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -553,15 +508,6 @@
       ]
     },
     {
-      "name": "ABILITY ENTERPRISE CO., LTD.",
-      "nameEn": "ABILITY ENTERPRISE CO., LTD.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "ABSYZ SOFTWARE CONSULTING DMCC",
       "nameEn": "Absyz",
       "nameZh": "",
@@ -596,15 +542,6 @@
       "url": "https://www.acfuture.com",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "Academia Sinica",
-      "nameEn": "Academia Sinica",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -691,24 +628,6 @@
       ]
     },
     {
-      "name": "ACCU THERM CORP.",
-      "nameEn": "ACCU THERM CORP.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Accucrazy",
-      "nameEn": "Accucrazy",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Accudire srl",
       "nameEn": "Accudire",
       "nameZh": "",
@@ -778,15 +697,6 @@
       "url": "https://www.acelifekorea.com/",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "Acer Incorporated",
-      "nameEn": "Acer,Predator",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -871,15 +781,6 @@
       ]
     },
     {
-      "name": "AcroCyte Therapeutics, Inc.",
-      "nameEn": "AcroCyte Therapeutics, Inc.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Acronis International GmbH - CH",
       "nameEn": "Acronis",
       "nameZh": "",
@@ -934,30 +835,12 @@
       ]
     },
     {
-      "name": "ACTECK TECHNOLOGY CO., LTD",
-      "nameEn": "ACTECK TECHNOLOGY CO., LTD",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Actility / Kerlink",
       "nameEn": "Actility",
       "nameZh": "",
       "url": "https://www.actility.com",
       "confIds": [
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "ACTION STAR TECHNOLOGY CO., LTD.",
-      "nameEn": "ACTION STAR TECHNOLOGY CO., LTD.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -1053,15 +936,6 @@
       ]
     },
     {
-      "name": "ADATA Technology Co., Ltd.",
-      "nameEn": "ADATA,XPG",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "AdCellerant",
       "nameEn": "Adcellerant",
       "nameZh": "",
@@ -1134,30 +1008,12 @@
       ]
     },
     {
-      "name": "ADLINK TECHNOLOGY INC.",
-      "nameEn": "ADLINK",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "ADM Tech LLC",
       "nameEn": "Tera Digital",
       "nameZh": "",
       "url": "https://tera-digital.com/",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "Administration for Digital Industries",
-      "nameEn": "Administration for Digital Industries",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -1169,15 +1025,6 @@
         "CES2026",
         "Computex2025",
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "ADOMAX TECHNOLOGY CO., LTD.",
-      "nameEn": "ADOMAX TECHNOLOGY CO., LTD.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -1226,15 +1073,6 @@
       ]
     },
     {
-      "name": "Advanced Acoustic Technology Corporation",
-      "nameEn": "AATC",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Advanced Communications & Electronics Systems Co (ACES",
       "nameEn": "Aces Co",
       "nameZh": "",
@@ -1268,24 +1106,6 @@
       "url": "https://maps.app.goo.gl/EC4z5nFWxpakiQff7",
       "confIds": [
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "Advanced Materials Co. |Ltd.",
-      "nameEn": "Advanced Materials Co. |Ltd.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Advantech Co., Ltd.",
-      "nameEn": "Advantech Co., Ltd.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -1379,15 +1199,6 @@
       ]
     },
     {
-      "name": "Aeolus Robotics Company",
-      "nameEn": "Aeolus Robotics Company",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Aequil Science",
       "nameEn": "Ww",
       "nameZh": "",
@@ -1421,15 +1232,6 @@
       "url": "https://www.aerojetrocketdyne.com",
       "confIds": [
         "SEMICONWest2025"
-      ]
-    },
-    {
-      "name": "Aeromax Technology Co., Ltd.",
-      "nameEn": "AEROMAX",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -1485,15 +1287,6 @@
       "url": "https://www.afero.io/",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "AFOX",
-      "nameEn": "AFOX",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -1566,15 +1359,6 @@
       "url": "https://theagi.company",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "AGI TECHNOLOGY CO., LTD.",
-      "nameEn": "AGi",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -1707,15 +1491,6 @@
       ]
     },
     {
-      "name": "AI TIMES INC",
-      "nameEn": "AI TIMES INC",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "AI-Tails",
       "nameEn": "Aitails",
       "nameZh": "",
@@ -1743,15 +1518,6 @@
       ]
     },
     {
-      "name": "AIC Inc.",
-      "nameEn": "AIC",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "AICU Inc.",
       "nameEn": "Aicu",
       "nameZh": "",
@@ -1776,15 +1542,6 @@
       "url": "https://aidall.ai/",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "AIDATA CORP.LTD.",
-      "nameEn": "aidata",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -1824,15 +1581,6 @@
       ]
     },
     {
-      "name": "AIFA TECHNOLOGY CORP.",
-      "nameEn": "AIFA TECH",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "aigement",
       "nameEn": "Plynai",
       "nameZh": "",
@@ -1851,15 +1599,6 @@
       ]
     },
     {
-      "name": "AII Max Technology",
-      "nameEn": "AII Max Technology",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "AIKUN(CHINA) ELECTRONICS COMPANY LIMITED",
       "nameEn": "AIKUN",
       "nameZh": "",
@@ -1875,15 +1614,6 @@
       "url": "https://ailat.kz/",
       "confIds": [
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "AILEEN AGRITECH BIO CO. | LTD.",
-      "nameEn": "AILEEN AGRITECH BIO CO. | LTD.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -1986,15 +1716,6 @@
       ]
     },
     {
-      "name": "Aiplux Technology Co., Ltd.",
-      "nameEn": "Aiplux Technology Co., Ltd.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "AIPS (Advanced Intellectual Processing Systems)",
       "nameEn": "Aips Ai",
       "nameZh": "",
@@ -2010,15 +1731,6 @@
       "url": "https://aiq.ai",
       "confIds": [
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "AiQ Smart Clothing Inc.",
-      "nameEn": "AiQ",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -2064,15 +1776,6 @@
       "url": "http://airlab.shop/",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "AirLive Technology Corporation",
-      "nameEn": "AirLive",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -2172,15 +1875,6 @@
       "url": "https://aistorm.ai/",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "AItewan BioMedical Technology Inc.",
-      "nameEn": "AItewan BioMedical Technology Inc.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -2535,15 +2229,6 @@
       ]
     },
     {
-      "name": "ALFA NETWORK INC",
-      "nameEn": "ALFA",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "ALGBIO",
       "nameEn": "Alg Bio",
       "nameZh": "",
@@ -2649,15 +2334,6 @@
       "url": "https://www.alixpartners.com/",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "All Best Electronics Co., Ltd.",
-      "nameEn": "All Best Electronics Co., Ltd.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -2805,15 +2481,6 @@
       ]
     },
     {
-      "name": "Alpenglow Tek",
-      "nameEn": "Alpenglow Tek",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "ALPES Co., Ltd.",
       "nameEn": "Alpes",
       "nameZh": "",
@@ -2829,15 +2496,6 @@
       "url": "https://www.alpha.ae",
       "confIds": [
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "Alpha Intelligence Manifolds",
-      "nameEn": "Alpha Intelligence Manifolds",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -3003,15 +2661,6 @@
       ]
     },
     {
-      "name": "AMAZING CHIP SEMICONDUCTOR CORPORATION",
-      "nameEn": "AMAZING CHIP SEMICONDUCTOR CORPORATION",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Amazon",
       "nameEn": "Amazon",
       "nameZh": "",
@@ -3057,15 +2706,6 @@
         "WAIC2025",
         "MWC2025",
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "Ambedded Technology Co., Ltd",
-      "nameEn": "Ambedded Technology",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -3162,15 +2802,6 @@
       ]
     },
     {
-      "name": "Amelio Biomedical Co., Ltd.",
-      "nameEn": "Amelio Biomedical Co., Ltd.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "America250.Inc.org",
       "nameEn": "America250",
       "nameZh": "",
@@ -3195,15 +2826,6 @@
       "url": "https://www.amfitrack.com/",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "AMICCOM Electronics Corporation",
-      "nameEn": "AMICCOM",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -3396,15 +3018,6 @@
       ]
     },
     {
-      "name": "Andes Technology Corporation",
-      "nameEn": "AndesCore™",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Andes Technology晶心科技",
       "nameEn": "",
       "nameZh": "",
@@ -3459,26 +3072,8 @@
       ]
     },
     {
-      "name": "AngkeInfo",
-      "nameEn": "AngkeInfo",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Aniah",
       "nameEn": "Aniah",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Anivance ai",
-      "nameEn": "Anivance ai",
       "nameZh": "",
       "url": "",
       "confIds": [
@@ -3530,15 +3125,6 @@
       "url": "https://ankido.iq/",
       "confIds": [
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "AnMo Electronics Corporation",
-      "nameEn": "AnMo, Dino-Lite",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -3605,15 +3191,6 @@
       ]
     },
     {
-      "name": "Antec Inc.",
-      "nameEn": "Antec Inc.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Antenova",
       "nameEn": "Antenova",
       "nameZh": "",
@@ -3668,15 +3245,6 @@
       ]
     },
     {
-      "name": "AnXpert Advanced Co., Ltd.",
-      "nameEn": "Ansys",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Any-Edge Inc.",
       "nameEn": "Viamonte1114",
       "nameZh": "",
@@ -3719,15 +3287,6 @@
       "url": "https://global.szaoz.com",
       "confIds": [
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "Apacer Technology Inc.",
-      "nameEn": "Apacer,宇瞻",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -3785,15 +3344,6 @@
       ]
     },
     {
-      "name": "APEX Precision Technology Corp.",
-      "nameEn": "Metal Circular Connector Series,Waterproof Connector Series,Mil-spec Connector Series",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Apex.AI, Inc.",
       "nameEn": "Apex",
       "nameZh": "",
@@ -3809,15 +3359,6 @@
       "url": "https://apla.co.kr/",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "APLEX Technology Inc.",
-      "nameEn": "APLEX,ADOTEC",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -4021,15 +3562,6 @@
       ]
     },
     {
-      "name": "AQUIVIO Co. |Ltd",
-      "nameEn": "AQUIVIO Co. |Ltd",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "AR 51",
       "nameEn": "Ar 51",
       "nameZh": "",
@@ -4202,24 +3734,6 @@
       ]
     },
     {
-      "name": "AREA T886 LTD.",
-      "nameEn": "AREA T886 LTD.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Areca Technology Corporation",
-      "nameEn": "ARECA",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Areen Solutions (Areen Tech",
       "nameEn": "Areentech",
       "nameZh": "",
@@ -4271,15 +3785,6 @@
       "url": "https://aria.mgmresorts.com/",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "ARIESYS TECHNOLOGY Co., LTD.",
-      "nameEn": "ARIESYS TECHNOLOGY Co., LTD.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -4383,15 +3888,6 @@
         "MWC2025",
         "Computex2025",
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "ARMCo Lab",
-      "nameEn": "ARMCo Lab",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -4692,24 +4188,6 @@
       ]
     },
     {
-      "name": "ASON INNOVATION",
-      "nameEn": "ASON INNOVATION",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "ASPEED Technology Inc.",
-      "nameEn": "ASPEED,Cupola360",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Aspeed Technology亚斯朋",
       "nameEn": "",
       "nameZh": "",
@@ -4734,15 +4212,6 @@
       "url": "https://www.aspilsan.com",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "ASRock Inc.",
-      "nameEn": "ASRock,ASRockRack,ASRock Industrial,ASJade Tech",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -4858,24 +4327,6 @@
       ]
     },
     {
-      "name": "ASUS TECHNOLOGY INC.",
-      "nameEn": "ASUS",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "ASUSTeK Computer Inc.",
-      "nameEn": "ASUSTeK Computer Inc.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "ASUSTOR Inc.",
       "nameEn": "ASUSTOR",
       "nameZh": "",
@@ -4975,15 +4426,6 @@
       ]
     },
     {
-      "name": "ATEN INTERNATIONAL CO., LTD.",
-      "nameEn": "ATEN",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Atitan Inc.",
       "nameEn": "Atitan",
       "nameZh": "",
@@ -5065,15 +4507,6 @@
       ]
     },
     {
-      "name": "ATP Electronics, Inc.",
-      "nameEn": "ATP Electronics, Inc.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "ATSC",
       "nameEn": "Atsc",
       "nameZh": "",
@@ -5107,15 +4540,6 @@
       "url": "https://www.atticlab.kr",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "ATW TECHNOLOGY INC.",
-      "nameEn": "ATW,LOOPCOMM",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -5275,15 +4699,6 @@
       ]
     },
     {
-      "name": "AURAS Technology Co., Ltd.",
-      "nameEn": "AURAS",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "AURCORE TECHNOLOGY INC.",
       "nameEn": "Aurcore",
       "nameZh": "",
@@ -5437,24 +4852,6 @@
       ]
     },
     {
-      "name": "AVC Industrial Corp.",
-      "nameEn": "AVC,全冠",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "AVEMA TECHNOLOGY CO., LTD.",
-      "nameEn": "AVEMA TECHNOLOGY CO., LTD.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "AVEPOINT GULF DMCC",
       "nameEn": "Avepoint",
       "nameZh": "",
@@ -5552,15 +4949,6 @@
       "url": "https://avon-ai.com/",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "AWAREK",
-      "nameEn": "AWAREK",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -6125,6 +5513,15 @@
       ]
     },
     {
+      "name": "BEC Technologies",
+      "nameEn": "BEC Technologies",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Bederly Company Limited",
       "nameEn": "Bederly Company Limited",
       "nameZh": "",
@@ -6248,6 +5645,24 @@
       "url": "https://bellaria.de/",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "Bellwether Electronic Corp.",
+      "nameEn": "Bellwether",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Bellwin Information Co Ltd",
+      "nameEn": "Bellwin",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -6585,6 +6000,15 @@
       ]
     },
     {
+      "name": "BIOSTAR MICROTECH INT'L CORP.",
+      "nameEn": "BIOSTAR",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Birla Cable Limited",
       "nameEn": "Birlacable",
       "nameZh": "",
@@ -6699,6 +6123,15 @@
       "url": "https://biyard.co/",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "BizLink International Corp.",
+      "nameEn": "BizLink",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -7389,6 +6822,15 @@
       ]
     },
     {
+      "name": "Brinno Incorporated",
+      "nameEn": "Brinno",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Brisk It",
       "nameEn": "Briskit",
       "nameZh": "",
@@ -7738,6 +7180,24 @@
       "url": "https://www.ccpcontactprobes.com/",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "C.D. Great Industry Co., LTD",
+      "nameEn": "C.D. Great Industry Co., LTD",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "C.Y. Intelligence Co., Ltd.",
+      "nameEn": "C.Y. Intelligence Co., Ltd.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -8248,6 +7708,15 @@
       ]
     },
     {
+      "name": "CAYIN Technology Co., Ltd.",
+      "nameEn": "CAYIN",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "CDMvision Yazilim Hizmetleri Ticaret Anonim Sirket",
       "nameEn": "Supar",
       "nameZh": "",
@@ -8272,6 +7741,15 @@
       "url": "https://cdnnow.pro",
       "confIds": [
         "GITEX2025"
+      ]
+    },
+    {
+      "name": "CE LINK LIMITED",
+      "nameEn": "CE LINK LIMITED",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -8482,6 +7960,15 @@
       ]
     },
     {
+      "name": "Cervoz Technology Co., Ltd.",
+      "nameEn": "Cervoz",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Cerwin Vega Mobile",
       "nameEn": "Cerwinvega",
       "nameZh": "",
@@ -8581,6 +8068,24 @@
       ]
     },
     {
+      "name": "ChangXin Innovations Technology CO.,Ltd.",
+      "nameEn": "ChangXin Innovations Technology CO.,Ltd.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Channel Well Technology Co., Ltd.",
+      "nameEn": "CWT",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Chargemate",
       "nameEn": "Chargemate",
       "nameZh": "",
@@ -8644,6 +8149,15 @@
       ]
     },
     {
+      "name": "Chenbro Micom Co., LTD.",
+      "nameEn": "Chenbro",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Chicago Phones Wholesale LLC",
       "nameEn": "Cpwmobiles",
       "nameZh": "",
@@ -8677,6 +8191,24 @@
       "url": "https://www.chiefmarketer.com/",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "CHIEFTEC - Matronix Int Co., Ltd.",
+      "nameEn": "CHIEFTEC",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Chih Kang Material Company Ltd.",
+      "nameEn": "Chih Kang Material Company Ltd.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -8734,6 +8266,15 @@
       ]
     },
     {
+      "name": "CHIPSET COMMUNICATION CO., LTD.",
+      "nameEn": "CHIPSET COMMUNICATION CO., LTD.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Chois Technology Co., Ltd.",
       "nameEn": "Thermosafer",
       "nameZh": "",
@@ -8758,6 +8299,15 @@
       "url": "https://samsungclab.com/chronomix",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "CHT Security Co., Ltd.",
+      "nameEn": "SecuTex,CypherCom,HorusEyes",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -8806,12 +8356,39 @@
       ]
     },
     {
+      "name": "Cincon Electronics Co., Ltd.",
+      "nameEn": "Cincon Electronics Co., Ltd.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Cincoze Co., Ltd.",
+      "nameEn": "Cincoze",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Cinemo GmbH",
       "nameEn": "Cinemo",
       "nameZh": "",
       "url": "https://www.cinemo.com/",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "CipherLab Co., Ltd.",
+      "nameEn": "CipherLab,欣技資訊",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -9473,6 +9050,15 @@
       ]
     },
     {
+      "name": "Coil Technology Corporation",
+      "nameEn": "Coil Technology Corporation",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Colder Products Company",
       "nameEn": "CPC",
       "nameZh": "",
@@ -9617,6 +9203,15 @@
       ]
     },
     {
+      "name": "Compal electronics, inc.",
+      "nameEn": "Compal",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Compal USA",
       "nameEn": "Compal",
       "nameZh": "",
@@ -9633,6 +9228,15 @@
       "url": "https://www.compassrose.co.kr/",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "Compertum Microsystems lnc",
+      "nameEn": "Compertum Microsystems lnc",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -9710,6 +9314,15 @@
     {
       "name": "COMPUTEX TAIPEI",
       "nameEn": "COMPUTEX TAIPEI",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Compuware Technology Inc.",
+      "nameEn": "CPW,supermicro,COMPUWARE",
       "nameZh": "",
       "url": "",
       "confIds": [
@@ -9804,6 +9417,15 @@
       "url": "https://connecteve.com",
       "confIds": [
         "GITEX2025"
+      ]
+    },
+    {
+      "name": "Connection Technology Systems Inc.",
+      "nameEn": "CTS",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -9940,6 +9562,15 @@
       "url": "https://www.becoolmen.com",
       "confIds": [
         "GITEX2025"
+      ]
+    },
+    {
+      "name": "Copartner Tech Corp.",
+      "nameEn": "Copartner Tech Corp.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -10224,12 +9855,30 @@
       ]
     },
     {
+      "name": "CreAlien Co., Ltd.",
+      "nameEn": "CreAlien, Vaporcool",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "CREATANT, Inc.",
       "nameEn": "Creatant",
       "nameZh": "",
       "url": "https://www.creatant.com",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "CREATING CLOUD TECHNOLOGY CO., LTD",
+      "nameEn": "WinNexus,WinVans",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -10360,6 +10009,15 @@
       ]
     },
     {
+      "name": "CSA Group Taiwan",
+      "nameEn": "CSA Group Taiwan",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "CSEM SA",
       "nameEn": "Csem",
       "nameZh": "",
@@ -10387,12 +10045,30 @@
       ]
     },
     {
+      "name": "CTC Union Technologies Co., Ltd.",
+      "nameEn": "CTC Union",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "CTHINGS.CO",
       "nameEn": "Cthings",
       "nameZh": "",
       "url": "https://cthings.co",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "CTK CONTACT ELECTRONICS CO., LTD",
+      "nameEn": "CTK",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -10802,6 +10478,15 @@
       ]
     },
     {
+      "name": "DAHUI TECH LIMITED LIABILITY COMPANY",
+      "nameEn": "Double-G",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "DaiShin Information & Communications Co., Ltd",
       "nameEn": "Mobilebase",
       "nameZh": "",
@@ -10961,6 +10646,15 @@
       "url": "https://www.dar-ste.com",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "Darveen Co., Ltd.",
+      "nameEn": "Darveen",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -11195,6 +10889,15 @@
       "url": "https://www.daton.ai/",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "Datotek International",
+      "nameEn": "Datotek,Dato,ARES",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -11645,6 +11348,15 @@
       ]
     },
     {
+      "name": "Delta Electronics, Inc.",
+      "nameEn": "Delta,Innergie,Vivitek",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Delta台达",
       "nameEn": "",
       "nameZh": "",
@@ -11957,6 +11669,15 @@
       "url": "https://dexatel.com/",
       "confIds": [
         "GITEX2025"
+      ]
+    },
+    {
+      "name": "Dexmart Technology Corporation",
+      "nameEn": "Dexmart Technology Corporation",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -12672,35 +12393,8 @@
       ]
     },
     {
-      "name": "Dongguan Qinghai Electronics Technology Co., Ltd.",
-      "nameEn": "Dongguan Qinghai Electronics Technology Co., Ltd.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Dongguan Qiyou Photoelectric co.,ltd",
       "nameEn": "Qiyou",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Dongguan Ruiheng Electronic Technology Co., Ltd.",
-      "nameEn": "MHD 瑞亨",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Dongguan Sibositong Industrial Co., Ltd.",
-      "nameEn": "JONSBO, JONSPLUS",
       "nameZh": "",
       "url": "",
       "confIds": [
@@ -12737,24 +12431,6 @@
     {
       "name": "DONGGUAN V-LINK DISPLAY TECHNOLOGY CO., LTD",
       "nameEn": "DONGGUAN V-LINK DISPLAY TECHNOLOGY CO., LTD",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Dongguan World Pass Industrial Co., Ltd.",
-      "nameEn": "Dongguan World Pass Industrial Co., Ltd.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Dongguan Xunling New Technology Co., LTD",
-      "nameEn": "Dongguan Xunling New Technology Co., LTD",
       "nameZh": "",
       "url": "",
       "confIds": [
@@ -12831,6 +12507,15 @@
       "url": "https://ShareYourGBs.com",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "Double Max International Co., Ltd.",
+      "nameEn": "Double Max International Co., Ltd.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -13584,6 +13269,15 @@
       ]
     },
     {
+      "name": "E Ink Holdings Inc.",
+      "nameEn": "E Ink Holdings Inc.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "e& (Etisalat)",
       "nameEn": "",
       "nameZh": "",
@@ -13602,12 +13296,30 @@
       ]
     },
     {
+      "name": "E-Century Technical & Industrial Corporation",
+      "nameEn": "E-Century",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "e-con Systems",
       "nameEn": "E Consystems",
       "nameZh": "",
       "url": "https://www.e-consystems.com/",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "E-CONN. ELECTRONIC CO., LTD.",
+      "nameEn": "E-CONN. ELECTRONIC CO., LTD.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -13698,6 +13410,15 @@
       "url": "https://www.eastphotonics.com",
       "confIds": [
         "GITEX2025"
+      ]
+    },
+    {
+      "name": "Eastern Global Corporation",
+      "nameEn": "Eastern Global",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -13901,6 +13622,15 @@
       ]
     },
     {
+      "name": "Ecolab Limited",
+      "nameEn": "Ecolab,Nalco Water",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Ecoldbrew Inc",
       "nameEn": "Pre Launch",
       "nameZh": "",
@@ -13966,6 +13696,15 @@
       ]
     },
     {
+      "name": "EDAC POWER ELECTRONICS CO., LTD.",
+      "nameEn": "EDAC,EDAC POWER",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "EDB",
       "nameEn": "Enterprisedb",
       "nameZh": "",
@@ -13990,6 +13729,15 @@
       "url": "https://www.edgesoundresearch.com",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "Edgecore Networks Corporation",
+      "nameEn": "Edgecore Networks",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -14080,6 +13828,24 @@
       "url": "https://www.edubba.ai/",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "EEChain Optronics Corp",
+      "nameEn": "EEChain Optronics Corp",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "EET/EDN",
+      "nameEn": "EET/EDN",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -14408,15 +14174,6 @@
       ]
     },
     {
-      "name": "ELSA Optronics Technology(ShenZhen) Co., Ltd",
-      "nameEn": "ELSA",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Eltex Enterprise Ltd.",
       "nameEn": "Eltex Co",
       "nameZh": "",
@@ -14517,15 +14274,6 @@
       ]
     },
     {
-      "name": "Emdoor Digital Technology Co., Ltd.",
-      "nameEn": "EMDOOR",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "EMECE YAZILIM EGİTİM VE DANISMANLIK LTD",
       "nameEn": "Emeceyazilim",
       "nameZh": "",
@@ -14539,6 +14287,15 @@
       "nameEn": "",
       "nameZh": "",
       "url": "https://www.ememory.com.tw",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Emerson",
+      "nameEn": "Emerson",
+      "nameZh": "",
+      "url": "",
       "confIds": [
         "Computex2025"
       ]
@@ -14824,6 +14581,15 @@
       ]
     },
     {
+      "name": "EngineStar Technology Inc.",
+      "nameEn": "EngineStar Technology Inc.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "ENGINO - NET LTD",
       "nameEn": "Engino",
       "nameZh": "",
@@ -15073,6 +14839,15 @@
       "url": "https://equativ.com/",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "Eraytroniks Company Limited",
+      "nameEn": "Eraytroniks Company Limited",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -15359,6 +15134,15 @@
       ]
     },
     {
+      "name": "Etron Technology, Inc.",
+      "nameEn": "Etron,eYs3D,DeCloak",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "EURO Corporation",
       "nameEn": "Eurohc",
       "nameZh": "",
@@ -15420,15 +15204,6 @@
       "url": "https://www.evanssion.com",
       "confIds": [
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "EVE Energy Co., Ltd.",
-      "nameEn": "EVE Energy",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -15712,15 +15487,6 @@
       ]
     },
     {
-      "name": "EXPRESS LUCK INDUSTRIAL (ZHONGSHAN) LIMITED",
-      "nameEn": "expressluck",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Exquitech",
       "nameEn": "Exquitech",
       "nameZh": "",
@@ -15847,6 +15613,15 @@
       ]
     },
     {
+      "name": "EZBOND CHEMICAL CO., LTD.",
+      "nameEn": "DOWSIL,ZYMET",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "EZELINK TELECOM LLC",
       "nameEn": "Ezelink",
       "nameZh": "",
@@ -15934,6 +15709,15 @@
       "url": "https://www.faa.gov/hazmat",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "FabiaTech Corporation",
+      "nameEn": "FabiaTech",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -16096,15 +15880,6 @@
       "url": "https://www.farmosystems.com/",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "Farreach Electronics Co.Limited",
-      "nameEn": "SKW, Farreach",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -16315,6 +16090,15 @@
       ]
     },
     {
+      "name": "Ficer Technology Co., Ltd.",
+      "nameEn": "Ficer,Ficer TradeMark Certificate ( Taiwan ),Ficer US TradeMark Certificate",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Field AI",
       "nameEn": "",
       "nameZh": "",
@@ -16421,15 +16205,6 @@
       "url": "https://www.firebird-group.com",
       "confIds": [
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "FIREFLY TECHNOLOGY CO.,LTD",
-      "nameEn": "FIREFLY TECHNOLOGY CO.,LTD",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -16731,6 +16506,15 @@
       ]
     },
     {
+      "name": "Forcecon Tech. Co., Ltd.",
+      "nameEn": "Forcecon Tech. Co., Ltd.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Forcepoint",
       "nameEn": "Forcepoint",
       "nameZh": "",
@@ -16800,6 +16584,15 @@
       "url": "https://www.formlabs.com",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "Formosa Chemicals & Fibre Corporation",
+      "nameEn": "TAIRILOY PC/ABS,TAIRILAC ABS,TAIRIPRO",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -17038,12 +16831,30 @@
       ]
     },
     {
+      "name": "Friendtrol Technologies, Inc.",
+      "nameEn": "Friendtrol Technologies, Inc.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Frontal",
       "nameEn": "Frontal",
       "nameZh": "",
       "url": "https://frontal.technology/",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "Frontier Technology Inc.",
+      "nameEn": "TrendSonic,ACE POWER",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -17080,6 +16891,15 @@
       "url": "https://www.frtrobotics.com/en",
       "confIds": [
         "GITEX2025"
+      ]
+    },
+    {
+      "name": "FS-TECH COMPANY LTD.",
+      "nameEn": "FS-TECH COMPANY LTD.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -17206,15 +17026,6 @@
       "url": "https://www.fu.ac.ae",
       "confIds": [
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "Fujian Touch-China Technology Co.,ltd.",
-      "nameEn": "Fujian Touch-China Technology Co.,ltd.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -17435,6 +17246,15 @@
       ]
     },
     {
+      "name": "G.Skill International Enterprise Co., Ltd.",
+      "nameEn": "G.SKILL",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "G1智能科技公司",
       "nameEn": "G1",
       "nameZh": "G1智能科技公司",
@@ -17468,15 +17288,6 @@
       "url": "https://www.gaaon.biz",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "Gainscha Auto ID Co., Ltd.",
-      "nameEn": "Gainscha",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -17534,6 +17345,15 @@
       ]
     },
     {
+      "name": "Garage+",
+      "nameEn": "Garage+",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Garaj/ Quantica",
       "nameEn": "Jazz",
       "nameZh": "",
@@ -17569,6 +17389,15 @@
       "url": "https://donteverforgetit.com/",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "Gates Industrial Singapore PTE LTD. Taiwan Branch",
+      "nameEn": "Gates Industrial Singapore PTE LTD. Taiwan Branch",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -17839,15 +17668,6 @@
       "url": "https://genians.com/",
       "confIds": [
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "Geniatech",
-      "nameEn": "Geniatech",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -18132,12 +17952,30 @@
       ]
     },
     {
+      "name": "Gi Far Technology Co., Ltd.",
+      "nameEn": "Gi Far Technology Co., Ltd.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "GIGA LOGISTICS INC",
       "nameEn": "Gigalogist",
       "nameZh": "",
       "url": "https://gigalogist.com/",
       "confIds": [
         "GITEX2025"
+      ]
+    },
+    {
+      "name": "GIGA-TMS INC.",
+      "nameEn": "PROMAG,SCANNEL",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -18148,6 +17986,15 @@
       "confIds": [
         "CES2026",
         "Computex2026",
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "GIGABYTE TECHNOLOGY CO., LTD.",
+      "nameEn": "GIGABYTE",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
         "Computex2025"
       ]
     },
@@ -18251,6 +18098,15 @@
       ]
     },
     {
+      "name": "GlacialTech Inc.",
+      "nameEn": "GlacialTech,GlacialPower",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "GLASS BASE GENERAL TRADING - L.L.C - O.P.C",
       "nameEn": "Glassbaseme",
       "nameZh": "",
@@ -18311,15 +18167,6 @@
       "url": "https://www.globalcallforwarding.com/",
       "confIds": [
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "GLOBAL CHIP INDUSTRIAL CO., LIMITED",
-      "nameEn": "Mellanox, SEAGATE, INTEL",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -18603,6 +18450,15 @@
       ]
     },
     {
+      "name": "GOLDKEY TECHNOLOGY CORPORATION",
+      "nameEn": "Neo Forza",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Goldor.net",
       "nameEn": "Goldor",
       "nameZh": "",
@@ -18787,6 +18643,15 @@
       "url": "https://grad.dk/",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "Graid Technology, Inc.",
+      "nameEn": "Graid Technology, Inc.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -19097,6 +18962,15 @@
       ]
     },
     {
+      "name": "GTA Material Co., Ltd.",
+      "nameEn": "GTA",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "GTIE-Institute of Science Tokyo",
       "nameEn": "GTIE-Institute",
       "nameZh": "",
@@ -19112,24 +18986,6 @@
       "url": "https://gtrsimulator.com/",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "Guangdong Chuntex Elite Electronic Technology Co., LTD",
-      "nameEn": "Guangdong Chuntex Elite Electronic Technology Co., LTD",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Guangdong Oshid Precision Intelligent Manufacturing Technology Co., Ltd.",
-      "nameEn": "OSHID",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -19178,71 +19034,8 @@
       ]
     },
     {
-      "name": "Guangzhou HAVIT Technology Co., Ltd.",
-      "nameEn": "Guangzhou HAVIT Technology Co., Ltd.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Guangzhou Heshi Office Equipment Co., Ltd.",
-      "nameEn": "Guangzhou Heshi Office Equipment Co., Ltd.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Guangzhou Jnp Enterprise Management Consulting Co.,Ltd.",
-      "nameEn": "Guangzhou Jnp Enterprise Management Consulting Co.,Ltd.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Guangzhou Juchuang Electronic Technology Co., Ltd",
       "nameEn": "Guangzhou Juchuang Electronic Technology Co., Ltd",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Guangzhou Ruixaming Electronics Technology Co., Ltd.",
-      "nameEn": "Guangzhou Ruixaming Electronics Technology Co., Ltd.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "GUANGZHOU SYBLE CO.,LTD",
-      "nameEn": "SYBLE",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Guangzhou Xianyou Intelligent Technology Co., Ltd",
-      "nameEn": "Guangzhou Xianyou Intelligent Technology Co., Ltd",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "GUANGZHOU ZONERICH BUSINESS MACHINE CO., LTD.",
-      "nameEn": "Zonerich",
       "nameZh": "",
       "url": "",
       "confIds": [
@@ -19256,6 +19049,15 @@
       "url": "https://www.guillemot.com/?lang=en",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "Gujitech SYSTEM TECHNOLOGY CO., LTD.",
+      "nameEn": "古吉",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -19274,6 +19076,15 @@
       "url": "https://www.gulfitd.com",
       "confIds": [
         "GITEX2025"
+      ]
+    },
+    {
+      "name": "GUS Technology Co.,Ltd",
+      "nameEn": "GUS Technology Co.,Ltd",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -19539,15 +19350,6 @@
       ]
     },
     {
-      "name": "HANGZHOU ZKONG NETWORKS CO., LTD",
-      "nameEn": "HANGZHOU ZKONG NETWORKS CO., LTD",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Hanlim Ce Corp.",
       "nameEn": "Sacon",
       "nameZh": "",
@@ -19608,15 +19410,6 @@
       "url": "https://www.hanseo.ac.kr",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "Hanshow Technology Co., LTD.",
-      "nameEn": "Hanshow Technology Co., LTD.",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -20362,15 +20155,6 @@
       ]
     },
     {
-      "name": "HKC CORPORATION LIMITED",
-      "nameEn": "HKC Corporation Limited",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "HKN Corporation",
       "nameEn": "Hkn Corporation",
       "nameZh": "",
@@ -20506,15 +20290,6 @@
         "CES2026",
         "MWC2025",
         "GITEX2025"
-      ]
-    },
-    {
-      "name": "HONGKONG CHASE-ONE INFORMATION CO., LIMITED",
-      "nameEn": "HONGKONG CHASE-ONE INFORMATION CO., LIMITED",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -20735,53 +20510,8 @@
       ]
     },
     {
-      "name": "Huilian cloud technology (Shenzhen) Co., Ltd",
-      "nameEn": "HVLANYN",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Huizhou Jiadalong Electronic Technology Co. , Ltd",
-      "nameEn": "GATERON",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Huizhou Jiuzi Electronic Technology Co.,Ltd",
       "nameEn": "Jiuzi Electronic",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Huizhou Shunxinjie Electronic Technology Co., Ltd.",
-      "nameEn": "SUNXI",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Huizhou SmartByte Technology Co.,Ltd",
-      "nameEn": "Huizhou SmartByte Technology Co.,Ltd",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Huizhou Trantek Electronics Co., Ltd.",
-      "nameEn": "TTC",
       "nameZh": "",
       "url": "",
       "confIds": [
@@ -20867,24 +20597,6 @@
       "url": "https://www.hummingbirdsmarthome.com",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "Hunan Dlsum Technology Co., Ltd",
-      "nameEn": "DLSUM",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "HUNAN FULLRIVER INFORMATION TECHNOLOGY CO.，LTD",
-      "nameEn": "HUNAN FULLRIVER INFORMATION TECHNOLOGY CO.，LTD",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -23284,15 +22996,6 @@
       ]
     },
     {
-      "name": "IQUNIX",
-      "nameEn": "IQUNIX",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "IQVIA / Cymer (ASML子公司)",
       "nameEn": "",
       "nameZh": "",
@@ -24025,35 +23728,8 @@
       ]
     },
     {
-      "name": "Jiangmen Hengji Crafts Technology Co., Ltd",
-      "nameEn": "Jiangmen Hengji Crafts Technology Co., Ltd",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Jiangsu Bravo View Electronic Technology Co.,LTD",
-      "nameEn": "Jiangsu Bravo View Electronic Technology Co.,LTD",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
       "name": "Jiangsu Enmane Electronics Industry Co., Ltd",
       "nameEn": "ENMANE",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
-      ]
-    },
-    {
-      "name": "Jiangxi Xingtai Technology Inc.",
-      "nameEn": "Jiangxi Xingtai Technology Inc.",
       "nameZh": "",
       "url": "",
       "confIds": [
@@ -24860,15 +24536,6 @@
       "url": "https://kini-sh.com/",
       "confIds": [
         "CES2026"
-      ]
-    },
-    {
-      "name": "Kinpower International Ltd",
-      "nameEn": "Kinpower International Ltd",
-      "nameZh": "",
-      "url": "",
-      "confIds": [
-        "Computex2025"
       ]
     },
     {
@@ -26537,6 +26204,15 @@
       "url": "https://www.et-ies.it",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "Linkreal Co., Ltd.",
+      "nameEn": "LR-LINK",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -31548,6 +31224,15 @@
       ]
     },
     {
+      "name": "Ningbo HYCONNECT Communication Technology Co., Ltd.",
+      "nameEn": "HYCONNECT",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "NinjaOne GmbH",
       "nameEn": "Ninjaone",
       "nameZh": "",
@@ -34584,6 +34269,15 @@
       "url": "https://inkposter.com/",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "Pocketbook International SA",
+      "nameEn": "InkPoster,Ionnyk",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -38994,6 +38688,15 @@
       ]
     },
     {
+      "name": "SHANGHAI VENSIN COMPUTER TECHNOLOGY CO., LTD",
+      "nameEn": "SHANGHAI VENSIN COMPUTER TECHNOLOGY CO., LTD",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Shanyos Pte Ltd",
       "nameEn": "Shanyos",
       "nameZh": "",
@@ -39154,6 +38857,258 @@
       "url": "https://www.shelly.com/",
       "confIds": [
         "GITEX2025"
+      ]
+    },
+    {
+      "name": "Shenyang Jesen Pos Co., Ltd.",
+      "nameEn": "Jesen",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen C&D Electronics Co. | Ltd. Jiaxing Branch",
+      "nameEn": "Shenzhen C&D Electronics Co. | Ltd. Jiaxing Branch",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen CSIP Science & Technology Co., Ltd",
+      "nameEn": "Shenzhen CSIP Science & Technology Co., Ltd",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen Cudy Technology Co,. Ltd.",
+      "nameEn": "Cudy",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen Depend Electronics Limited",
+      "nameEn": "Depend",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen DYscan Technology Co., Ltd",
+      "nameEn": "Shenzhen DYscan Technology Co., Ltd",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "SHENZHEN ELECTRON TECHNOLOGY CO.,LTD",
+      "nameEn": "SHENZHEN ELECTRON TECHNOLOGY CO.,LTD",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen Fluence Technology PLC.",
+      "nameEn": "Shenzhen Fluence Technology PLC.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen Gooxi Digital Intelligence Technology Co., Ltd.",
+      "nameEn": "Gooxi",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen Hi-Net Technology Co.,Ltd",
+      "nameEn": "Shenzhen Hi-Net Technology Co.,Ltd",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen Huikeyuan Co., Ltd",
+      "nameEn": "Shenzhen Huikeyuan Co., Ltd",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "ShenZhen KingDian Technology Co.,Limited",
+      "nameEn": "ShenZhen KingDian Technology Co.,Limited",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen KINGONE Information Technology Co., LTD",
+      "nameEn": "Shenzhen KINGONE Information Technology Co., LTD",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen KTC Commercial Display Technology Co., Ltd.",
+      "nameEn": "Shenzhen KTC Commercial Display Technology Co., Ltd.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "SHENZHEN KYSONA INTELLIGENT EQUIPMENT CO., LTD",
+      "nameEn": "Kysona",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen Lingdechuang Technology Co., Ltd.",
+      "nameEn": "Fanxiang, Fikwot, Ediloca",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "shenzhen macwell electronics co.,ltd",
+      "nameEn": "shenzhen macwell electronics co.,ltd",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "SHENZHEN MADIGI ELECTRONIC TECHNOLOGY CO.,LTD",
+      "nameEn": "MADIGI",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen Maxtang Computer Co., Ltd",
+      "nameEn": "Maxtang",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen Meetion Tech Co., Limited",
+      "nameEn": "Meetion",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "SHENZHEN MINEW TECHNOLOGIES CO., LTD.",
+      "nameEn": "SHENZHEN MINEW TECHNOLOGIES CO., LTD.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen Oreton Technology Co., Ltd",
+      "nameEn": "Oreton",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "ShenZhen Realbom Intellitech CO.,LTD",
+      "nameEn": "ShenZhen Realbom Intellitech CO.,LTD",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen Rrj-Display Technology Co.,Ltd",
+      "nameEn": "Shenzhen Rrj-Display Technology Co.,Ltd",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "Shenzhen Thinkview Tech Co., Ltd",
+      "nameEn": "Thinkview",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "SHENZHEN XASTRA TECHNOLOGY CO.,LTD",
+      "nameEn": "SHENZHEN XASTRA TECHNOLOGY CO.,LTD",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "SHENZHEN XIN SAIKE TECHNOLOGY CO., LTD.",
+      "nameEn": "SHENZHEN XIN SAIKE TECHNOLOGY CO., LTD.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "SHENZHENSHI JIUMENG ELECTRONICS TECHNOLOGY CO.,LTD",
+      "nameEn": "JIUMENG",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -42087,6 +42042,15 @@
       ]
     },
     {
+      "name": "Sunyon Industry Co.,Ltd Dong Guan China",
+      "nameEn": "Sunyon Industry Co.,Ltd Dong Guan China",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Superb AI Inc.",
       "nameEn": "Superb AI Inc.",
       "nameZh": "",
@@ -42194,6 +42158,15 @@
       "url": "https://www.sutra-management.com",
       "confIds": [
         "GITEX2025"
+      ]
+    },
+    {
+      "name": "Suzhou BEEHE Technology Co., Ltd",
+      "nameEn": "BEEHE",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -44560,6 +44533,15 @@
       "url": "https://www.topaztel.com",
       "confIds": [
         "GITEX2025"
+      ]
+    },
+    {
+      "name": "Topdisk Enterprise Co., Ltd",
+      "nameEn": "Topdisk Enterprise Co., Ltd",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -47751,6 +47733,15 @@
       ]
     },
     {
+      "name": "Weibu Information Inc.",
+      "nameEn": "Weibu",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "WEJHA",
       "nameEn": "Wejha",
       "nameZh": "",
@@ -47784,6 +47775,15 @@
       "url": "https://welhire.ai",
       "confIds": [
         "GITEX2025"
+      ]
+    },
+    {
+      "name": "WELKIN INDUSTRIAL GROUP LIMITED",
+      "nameEn": "WELKIN INDUSTRIAL GROUP LIMITED",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
@@ -48830,6 +48830,24 @@
       ]
     },
     {
+      "name": "XIAMEN AIYIN TECHNOLOGY CO., LTD.",
+      "nameEn": "XIAMEN AIYIN TECHNOLOGY CO., LTD.",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
+      "name": "XIAMEN MAKEN TECH CO., LTD",
+      "nameEn": "XIAMEN MAKEN TECH CO., LTD",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Xitst Co.,Ltd.",
       "nameEn": "Xitst",
       "nameZh": "",
@@ -49373,6 +49391,15 @@
       ]
     },
     {
+      "name": "YUFENG BATTERY",
+      "nameEn": "Henli Max,NSN,SUYU Max",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
+      ]
+    },
+    {
       "name": "Yukai Engineering Inc.",
       "nameEn": "Ux Xu",
       "nameZh": "",
@@ -49697,6 +49724,15 @@
       "url": "https://www.zf.com/",
       "confIds": [
         "CES2026"
+      ]
+    },
+    {
+      "name": "Zhaolong Interconnect Technology Co.,Ltd",
+      "nameEn": "Zhaolong Interconnect Technology Co.,Ltd",
+      "nameZh": "",
+      "url": "",
+      "confIds": [
+        "Computex2025"
       ]
     },
     {
